@@ -1,0 +1,100 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="flex" >
+    <p>Pontszám: {{ score }}</p>
+    <p>Futam: {{ streak }}</p>
+</div>
+
+<h4>Kerdés:</h4>
+<h5>{{ question }}</h5>
+<br>
+
+
+{% if question_type == "MC" %} <!-- Multiple choice questions -->
+<form method="POST" action="{{ url_for('process_MC', exam=exam) }}" >
+  <label><input type="radio" name="choice" value="{{ choices[0] }}">{{ choices[0] }}</label><br>
+  <label><input type="radio" name="choice" value="{{ choices[1] }}">{{ choices[1] }}</label><br>
+  <label><input type="radio" name="choice" value="{{ choices[2] }}">{{ choices[2] }}</label><br>
+  <label><input type="radio" name="choice" value="{{ choices[3] }}">{{ choices[3] }}</label><br><br>
+  <button type="submit">Beküldés</button>
+</form>
+
+
+{% elif question_type == "FRQ" %} <!-- Writing questions - save for last -->
+<p>Kerdés mostanáig nem muködik</p>
+<input type="text" id="name" name="name" required minlength="4" maxlength="8" size="100" />
+<br><br>
+<a href="{{ url_for('show_question', exam=exam)}}">Tovább</a>
+
+
+{% elif question_type == "SA" %} <!-- Select all questions -->
+<form method="POST" action="{{ url_for('process_SA', exam=exam) }}" >
+    {% for choice in choices %}
+    <label><input type='checkbox' name="choice" value="{{ choice }}">{{ choice }}</label><br>
+    {% endfor %}
+    <br>
+    <button type="submit">Beküldés</button>
+</form>
+
+{% elif question_type[0:3] == "MAP" %} <!-- Map questions -->
+    <p>Kerdés mostanáig nem muködik</p> <br>
+    <a href="{{ url_for('show_question', exam=exam)}}">Tovább</a>
+
+    {% if question_type == "MAP_CITIES" %}
+    <div class="map-container">
+    <img src="{{ url_for('static', filename='blank_city_map.png') }}" alt="Blank City Map">
+
+    <a class="dot" href="{{ url_for('process_MAP', exam='/ŐV', choice='Budapest') }}" style="top: 35%; left: 78%;"></div>
+    </div>
+
+    {% elif question_type == "MAP_WATER" %}
+    <div class="map-container">
+    <img src="{{ url_for('static', filename='blank_water_map.png') }}" alt="Blank Water Map">
+
+    <a class="dot" href="{{ url_for('process_MAP', exam='/ŐV', choice='Duna') }}" style="top: 35%; left: 78%;"></div>
+    </div>
+
+    {% elif question_type == "MAP_PEAKS" %}
+    <div class="map-container">
+    <img src="{{ url_for('static', filename='blank_peak_map.png') }}" alt="Blank Mountain Peak Map">
+
+    <a class="dot" href="{{ url_for('process_MAP', exam='/ŐV', choice='Bükk') }}" style="top: 35%; left: 78%;"></div>
+    </div>
+
+    {% elif question_type == "MAP_MOUNTAIN_RANGES" %}
+    <div class="map-container">
+    <img src="{{ url_for('static', filename='blank_range_map.png') }}" alt="Blank Mountain Range Map">
+
+    <a class="dot" href="{{ url_for('process_MAP', exam='/ŐV', choice='Budapest') }}" style="top: 35%; left: 78%;"></div>
+    </div>
+
+    {% elif question_type == "MAP_COUNTRIES" %}
+    <div class="map-container">
+    <img src="{{ url_for('static', filename='blank_country_map.png') }}" alt="Blank Country Map">
+
+    <a class="dot" href="{{ url_for('process_MAP', exam='/ŐV', choice='Ausztria') }}" style="top: 35%; left: 78%;"></div>
+    </div>
+
+    {% elif question_type == "MAP_LANDSCAPES" %}
+    <div class="map-container">
+    <img src="{{ url_for('static', filename='blank_landscape_map.png') }}" alt="Blank Landscape Map">
+
+    <a class="dot" href="{{ url_for('process_MAP', exam='/ŐV', choice='Alföld') }}" style="top: 35%; left: 78%;"></div>
+    </div>
+
+    {% elif question_type == "MAP_REGIONS" %}
+    <div class="map-container">
+    <img src="{{ url_for('static', filename='blank_region_map.png') }}" alt="Blank Region Map">
+
+    <a class="dot" href="{{ url_for('process_MAP', exam='/ŐV', choice='Szëkelyföld') }}" style="top: 35%; left: 78%;"></div>
+    </div>
+    {% endif %}
+    
+
+{% endif %}
+
+<br>
+
+{% endblock %}

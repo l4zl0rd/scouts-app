@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h4>Térkép Helyes Válaszal:</h4>
+<a href="{{ url_for('show_question', exam=exam) }}">Tovább</a>
+<br><br>
+<div class="map-container">
+    <img src="{{ url_for('static', filename=map_type) }}" alt="Complete Map">
+</div>
+<br><br>
+
+
+{% endblock %}
