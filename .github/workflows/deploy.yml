@@ -1,0 +1,56 @@
+# The workflow will not be able to build the Docker image yet, because our scout_study/ application folder hasn't been created. That's expected at this stage, not a mistake in your YAML.
+name: Test and deploy
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+  id-token: write
+
+env:
+  REGION: us-central1
+  SERVICE: scouts-app
+  IMAGE: us-central1-docker.pkg.dev/${{ vars.GCP_PROJECT_ID }}/scouts-app/scouts-app:${{ github.sha }}
+
+jobs:
+  test-build-deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - run: pip install -r requirements.txt -r requirements-dev.txt
+      - run: pytest
+
+      - uses: google-github-actions/auth@v3
+        with:
+          workload_identity_provider: ${{ vars.GCP_WIF_PROVIDER }}
+          service_account: ${{ vars.GCP_DEPLOY_SA }}
+
+      - uses: google-github-actions/setup-gcloud@v3
+
+      - run: gcloud auth configure-docker "$REGION-docker.pkg.dev" --quiet
+      - run: docker build -t "$IMAGE" .
+      - run: docker push "$IMAGE"
+
+      - name: Deploy to the live site
+        if: github.event_name == 'push'
+        run: |
+          gcloud run deploy "$SERVICE" --image "$IMAGE" --region "$REGION" \
+            --service-account "${{ vars.GCP_APP_SA }}" --allow-unauthenticated
+          gcloud run services update-traffic "$SERVICE" --region "$REGION" --to-latest
+
+      - name: Deploy a preview for this pull request
+        if: github.event_name == 'pull_request'
+        run: |
+          gcloud run deploy "$SERVICE" --image "$IMAGE" --region "$REGION" \
+            --service-account "${{ vars.GCP_APP_SA }}" \
+            --tag "pr-${{ github.event.pull_request.number }}" --no-traffic
