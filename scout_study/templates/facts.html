@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Facts | The Scouts App{% endblock %}
+{% block content %}
+  <h1>Study Facts</h1>
+  <ul>
+    {% for fact in facts %}
+      <li>
+        <a href="{{ url_for('fact_detail', fact_id=fact.id) }}">
+          {{ fact.question_hu }}
+        </a>
+      </li>
+    {% endfor %}
+  </ul>
+{% endblock %}
