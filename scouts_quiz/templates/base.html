@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+    <head>
+        <title>{% block title %}Scout Quiz{% endblock %}</title>
+        <meta charset="utf-8"/>
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    </head>
+    <nav>
+        <div class="flex">
+            <a href="{{ url_for('root') }}">Haza</a>
+            <a href="{{ url_for('about') }}">Rólunk</a>
+            <a href="{{ url_for('delete_my_cookie') }}">Töröl</a>
+        </div>
+    </nav>
+    <body>
+    
+    <div class="content_padding">
+
+    <h1>Cserkész Vizsga App</h1>
+
+    {% for category, message in get_flashed_messages(with_categories=true) %}
+      <div class="flash {{ category }}">{{ message }}</div>
+    {% endfor %}
+    
+    {% block content %}{% endblock %}
+
+    </div>
+    
+    </body>
+</html>

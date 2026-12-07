@@ -1,0 +1,87 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="flex" >
+    <p>Pontszám: {{ score }}</p>
+    <p>Futam: {{ streak }}</p>
+</div>
+
+<h4>Kerdés:</h4>
+{{ fact_and_distractors[0] }}
+<br><br>
+
+
+{% if question_type == "MC" %} <!-- Multiple choice questions -->
+<form method="POST" action="{{ url_for('show_question', exam='/ŐV') + '/resultMC' }}" >
+  <label><input type="radio" name="choice" value="{{ fact_and_distractors[1] }}">{{ fact_and_distractors[1] }}</label><br>
+  <label><input type="radio" name="choice" value="{{ fact_and_distractors[2] }}">{{ fact_and_distractors[2] }}</label><br>
+  <label><input type="radio" name="choice" value="{{ fact_and_distractors[3] }}">{{ fact_and_distractors[3] }}</label><br>
+  <label><input type="radio" name="choice" value="{{ fact_and_distractors[4] }}">{{ fact_and_distractors[4] }}</label><br><br>
+  <button type="submit">Beküldés</button>
+</form>
+
+
+{% elif question_type == "FRQ" %} <!-- Writing questions - save for last -->
+<input type="text" id="name" name="name" required minlength="4" maxlength="8" size="10" />
+
+
+{% elif question_type == "SA" %} <!-- Select all questions -->
+<input type='checkbox' name="choice">
+
+{% elif question_type[0:3] == "MAP" %} <!-- Map questions -->
+
+    {% if question_type == "MAP_CITIES" %}
+    <div class="map-container">
+    <img src="{{ url_for('static', filename='blank_city_map.png') }}" alt="Blank City Map">
+
+    <a class="dot" href="{{ url_for('show_question', exam='/ŐV', name='Budapest', map_type='city_map.png') + '/resultMAP' }} style="top: 35%; left: 78%;"></div>
+    </div>
+
+    {% elif question_type == "MAP_WATER" %}
+    <div class="map-container">
+    <img src="{{ url_for('static', filename='blank_water_map.png') }}" alt="Blank Water Map">
+
+    <a class="dot" href="{{ url_for('show_question', exam='/ŐV', name='Duna', map_type='water_map.png') + '/resultMAP' }} style="top: 35%; left: 78%;"></div>
+    </div>
+
+    {% elif question_type == "MAP_PEAKS" %}
+    <div class="map-container">
+    <img src="{{ url_for('static', filename='blank_peak_map.png') }}" alt="Blank Mountain Peak Map">
+
+    <a class="dot" href="{{ url_for('show_question', exam='/ŐV', name='Székelyföld', map_type='peak_map.png') + '/resultMAP' }} style="top: 35%; left: 78%;"></div>
+    </div>
+
+    {% elif question_type == "MAP_MOUNTAIN_RANGES" %}
+    <div class="map-container">
+    <img src="{{ url_for('static', filename='blank_range_map.png') }}" alt="Blank Mountain Range Map">
+
+    <a class="dot" href="{{ url_for('show_question', exam='/ŐV', name='Székelyföld', map_type='range_map.png') + '/resultMAP' }} style="top: 35%; left: 78%;"></div>
+    </div>
+
+    {% elif question_type == "MAP_COUNTRIES" %}
+    <div class="map-container">
+    <img src="{{ url_for('static', filename='blank_country_map.png') }}" alt="Blank Country Map">
+
+    <a class="dot" href="{{ url_for('show_question', exam='/ŐV', name='Székelyföld', map_type='country_map.png') + '/resultMAP' }} style="top: 35%; left: 78%;"></div>
+    </div>
+
+    {% elif question_type == "MAP_LANDSCAPES" %}
+    <div class="map-container">
+    <img src="{{ url_for('static', filename='blank_landscape_map.png') }}" alt="Blank Landscape Map">
+
+    <a class="dot" href="{{ url_for('show_question', exam='/ŐV', name='Alföld', map_type='landscape_map.png') + '/resultMAP' }} style="top: 35%; left: 78%;"></div>
+    </div>
+
+    {% elif question_type == "MAP_REGIONS" %}
+    <div class="map-container">
+    <img src="{{ url_for('static', filename='blank_region_map.png') }}" alt="Blank Region Map">
+
+    <a class="dot" href="{{ url_for('show_question', exam='/ŐV', name='Székelyföld', map_type='region_map.png') + '/resultMAP' }} style="top: 35%; left: 78%;"></div>
+    </div>
+    {% endif %}
+    
+
+{% endif %}
+
+{% endblock %}
