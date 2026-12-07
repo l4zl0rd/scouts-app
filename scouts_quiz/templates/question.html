@@ -1,0 +1,94 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="flex" >
+    <p>Pontszám: {{ score }}</p>
+    <p>Futam: {{ streak }}</p>
+</div>
+
+<h4>Kerdés:</h4>
+{{ fact_and_distractors[0] }}
+<br><br>
+
+
+{% if question_type == "MC" %} <!-- Multiple choice questions -->
+<form method="POST" action="{{ url_for('show_question', exam='/ŐV') + '/resultMC' }}" >
+  <label><input type="radio" name="choice" value="{{ fact_and_distractors[1] }}">{{ fact_and_distractors[1] }}</label><br>
+  <label><input type="radio" name="choice" value="{{ fact_and_distractors[2] }}">{{ fact_and_distractors[2] }}</label><br>
+  <label><input type="radio" name="choice" value="{{ fact_and_distractors[3] }}">{{ fact_and_distractors[3] }}</label><br>
+  <label><input type="radio" name="choice" value="{{ fact_and_distractors[4] }}">{{ fact_and_distractors[4] }}</label><br><br>
+  <button type="submit">Beküldés</button>
+</form>
+
+
+{% elif question_type == "FRQ" %} <!-- Writing questions - save for last -->
+<input type="text" id="name" name="name" required minlength="4" maxlength="8" size="10" />
+
+
+{% elif question_type == "SA" %} <!-- Select all questions -->
+<input type='checkbox' name="choice">
+
+{% elif question_type[0:3] == "MAP" %} <!-- Map questions -->
+
+    {% if question_type == "MAP_CITIES" %}
+    <div class="map-container">
+    <img src="/static/blank_city-map.png" alt="Blank City Map">
+
+    <div class="dot" data-city="Budapest" style="top: 35%; left: 78%;" title="Budapest"></div>
+    <div class="dot" data-city="Pécs"   style="top: 28%; left: 48%;" title="Pécs"></div>
+    <div class="dot" data-city="Székesfehérvár"    style="top: 42%; left: 85%;" title="Székesfehérvár"></div>
+    </div>
+    {% elif question_type == "MAP_WATER" %}
+    <div class="map-container">
+    <img src="/static/blank-water-map.png" alt="Blank Water Map">
+
+    <div class="dot" data-river="Duna" style="top: 35%; left: 78%;" title="Duna"></div>
+    <div class="dot" data-river="Tisza"   style="top: 28%; left: 48%;" title="Tisza"></div>
+    <div class="dot" data-river="Dráva"    style="top: 42%; left: 85%;" title="Dráva"></div>
+    </div>
+    {% elif question_type == "MAP_PEAKS" %}
+    <div class="map-container">
+    <img src="/static/blank-peaks-map.png" alt="Blank Mountain Peak Map">
+
+    <div class="dot" data-river="Duna" style="top: 35%; left: 78%;" title="Duna"></div>
+    <div class="dot" data-river="Tisza"   style="top: 28%; left: 48%;" title="Tisza"></div>
+    <div class="dot" data-river="Dráva"    style="top: 42%; left: 85%;" title="Dráva"></div>
+    </div>
+    {% elif question_type == "MAP_MOUNTAIN_RANGES" %}
+    <div class="map-container">
+    <img src="/static/blank-range-map.png" alt="Blank Mountain Range Map">
+
+    <div class="dot" data-river="Duna" style="top: 35%; left: 78%;" title="Duna"></div>
+    <div class="dot" data-river="Tisza"   style="top: 28%; left: 48%;" title="Tisza"></div>
+    <div class="dot" data-river="Dráva"    style="top: 42%; left: 85%;" title="Dráva"></div>
+    </div>
+    {% elif question_type == "MAP_COUNTRIES" %}
+    <div class="map-container">
+    <img src="/static/blank-country-map.png" alt="Blank Country Map">
+
+    <div class="dot" data-river="Duna" style="top: 35%; left: 78%;" title="Duna"></div>
+    <div class="dot" data-river="Tisza"   style="top: 28%; left: 48%;" title="Tisza"></div>
+    <div class="dot" data-river="Dráva"    style="top: 42%; left: 85%;" title="Dráva"></div>
+    </div>
+    {% elif question_type == "MAP_LANDSCAPES" %}
+    <div class="map-container">
+    <img src="/static/blank-landscape-map.png" alt="Blank Landscape Map">
+
+    <div class="dot" data-river="Duna" style="top: 35%; left: 78%;" title="Duna"></div>
+    <div class="dot" data-river="Tisza"   style="top: 28%; left: 48%;" title="Tisza"></div>
+    <div class="dot" data-river="Dráva"    style="top: 42%; left: 85%;" title="Dráva"></div>
+    </div>
+    {% elif question_type == "MAP_REGIONS" %}
+    <div class="map-container">
+    <img src="/static/blank-region-map.png" alt="Blank Region Map">
+
+    <div class="dot" data-river="Duna" style="top: 35%; left: 78%;" title="Duna"></div>
+    <div class="dot" data-river="Tisza"   style="top: 28%; left: 48%;" title="Tisza"></div>
+    <div class="dot" data-river="Dráva"    style="top: 42%; left: 85%;" title="Dráva"></div>
+    </div>
+    {% endif %}
+
+{% endif %}
+
+{% endblock %}

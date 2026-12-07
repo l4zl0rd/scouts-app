@@ -1,0 +1,83 @@
+#!/usr/bin/env python3 
+
+from __init__ import app
+from flask import render_template, request, session, flash, redirect, make_response, url_for
+from dbutil import get_fact, get_fact_with_distractors, get_random_fact_id, randomize_order_of_answers
+import uuid
+
+
+one_year_seconds = 60*60*24*365
+
+
+@app.route("/")
+def root():
+    #flash("", category='hidden')
+    return render_template("welcome.html")
+
+
+@app.route("/about")
+def about():
+    #flash("", category='hidden')
+    return render_template("about.html")
+
+
+@app.route("/fact/<string:fact_id>")
+def show_fact(fact_id: str):
+    fact = get_fact(fact_id)
+    #flash("", category='hidden')
+    return render_template("fact.html", fact=fact)
+
+
+@app.route("/question/<string:exam>")
+def show_question(exam: str):
+    fact_and_distractors = get_fact_with_distractors(get_random_fact_id(exam))
+    session['correct_answer'] = fact_and_distractors[1]
+    return render_template("question.html", fact_and_distractors=randomize_order_of_answers(fact_and_distractors), question_type="MC", exam=exam, score=session['score'], streak=session['streak'])
+
+
+@app.route("/question/<string:exam>/resultMC", methods=['POST'])
+def process_MC(exam: str):
+    choice = request.form.get("choice")
+    correct = session.pop('correct_answer')
+    if choice == correct:
+        session['score'] += 1
+        session['streak'] += 1
+        flash("Ez az!", category='success')
+    else:
+        session['streak'] = 0
+        flash(f"Majdnem. Válasz: {correct}.", category='error')
+    return redirect(url_for("show_question", exam=exam))
+
+
+@app.after_request
+def set_cookie(response, max_age=one_year_seconds):
+    cookie_set = False
+
+    # Check if this is a browser
+    if 'browser_id' in session:
+        return response
+
+    # Check if cookie is already set
+    if cookie_set:
+        return response
+
+    # Check if variables are in place
+    if not session.get('score', 0):
+        session['score'] = 0
+    if not session.get('score', 0):
+        session['streak'] = 0
+
+    # If cookie not, set it
+    browser_id = str(uuid.uuid4())
+    session['browser_id'] = browser_id
+    response.set_cookie('scout_cookie', browser_id, max_age=max_age, httponly=True, secure=True)
+    return response
+
+
+@app.route("/forget_me")
+def delete_my_cookie():
+    response = make_response(redirect(url_for('root')))
+    response.delete_cookie('scout_cookie', path="/")
+    session.clear() 
+    set_cookie(response)
+    return response
