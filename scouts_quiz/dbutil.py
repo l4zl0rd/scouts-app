@@ -41,14 +41,13 @@ def get_random_fact_id(exam: str, buckets: dict):
             
             fact_id = j.get("id")
             bucket = buckets.get(fact_id, 0)
+            bucket = min(max(bucket, 0), 4)  # Add a cap on the weights
             weight = 1 / (2 ** bucket)
 
             total_weight += weight
 
             if random.random() < weight / total_weight:
                 selected = fact_id
-    # if selected == None:  # need this or else App complains with 'NoneType' object has no attribute 'get'
-    #     return None
     return selected
 
 
