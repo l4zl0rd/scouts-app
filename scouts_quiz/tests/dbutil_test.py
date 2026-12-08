@@ -13,7 +13,7 @@ from dbutil import get_fact, get_question, get_random_fact_id, get_exam_from_id,
 
 def test_get_fact_hist_ov_079():
     fact_id = "history-ov-079"
-    assert get_fact(fact_id) == ("Mely állítások jellemzik a mai Magyarország nemzeti felelősségvállalását?", "Új magyar alaptörvény; a kormány felelősséget érez az elszakadt területeken és a nyugati diaszpórában élő magyarokért; a külföldön élő magyarság is része az összmagyarságnak, és feladatunk a nemzet jó hírének erősítése és felvirágozásának segítése")
+    assert get_fact(fact_id) == ("Mely állítások jellemzik a mai Magyarország nemzeti felelősségvállalását?", "Magyarország 2011-ben új Alaptörvényt fogadott el; A magyar állam felelősséget érez a határain kívül élő magyarokért is; A külföldön élő magyar közösségek is a magyar nemzet részét képezik; A nemzetpolitika céljai közé tartozik a magyar közösségek fennmaradásának és fejlődésének támogatása; A magyar kultúra és a nemzeti kapcsolatok ápolása fontos feladat.")
 
 
 def test_get_question():
@@ -22,7 +22,7 @@ def test_get_question():
 
 
 def test_get_random_fact_id():
-    fact_id = get_random_fact_id("ŐV")
+    fact_id = get_random_fact_id("ŐV", {})
     print(fact_id)
     assert get_exam_from_id(fact_id) == "ŐV"
 

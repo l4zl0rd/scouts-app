@@ -28,21 +28,28 @@ def get_question(fact_id: str):
     return None
 
 
-def get_random_fact_id(exam: str):
+def get_random_fact_id(exam: str, buckets: dict):
     selected = None
-    count = 0
+    total_weight = 0
 
     with open("data/facts.jsonl", mode='r', encoding='utf-8') as f:
         for line in f:
             j = json.loads(line)
 
-            if j.get("exam") == exam:
-                count += 1
-                if random.randrange(count) == 0:
-                    selected = j
-    if selected == None:  # need this or else App complains with 'NoneType' object has no attribute 'get'
-        return None
-    return selected.get("id")
+            if j.get("exam") != exam:
+                continue
+            
+            fact_id = j.get("id")
+            bucket = buckets.get(fact_id, 0)
+            weight = 1 / (2 ** bucket)
+
+            total_weight += weight
+
+            if random.random() < weight / total_weight:
+                selected = fact_id
+    # if selected == None:  # need this or else App complains with 'NoneType' object has no attribute 'get'
+    #     return None
+    return selected
 
 
 def get_exam_from_id(fact_id: str):

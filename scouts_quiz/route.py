@@ -39,11 +39,15 @@ def show_fact(fact_id: str):
 
 @app.route("/question/<string:exam>")
 def show_question(exam: str):
-    question_details = get_question(get_random_fact_id(exam))
+    fact_id = get_random_fact_id(exam, session.get("question_buckets", {}))
+    question_details = get_question(fact_id)
     question_type = question_details[0]
     question = question_details[1]
     choices = question_details[2:]
     session['question_type'] = question_type
+    session['fact_id'] = fact_id
+    if fact_id not in session["question_buckets"]:
+        session["question_buckets"][fact_id] = 0
 
     if question_type == "MC":
         session['correct_answer'] = question_details[2]
@@ -65,13 +69,22 @@ def show_question(exam: str):
 def process_MC(exam: str):
     choice = request.form.get("choice")
     correct = session.pop('correct_answer')
+    buckets = session['question_buckets']
+    fact_id = session['fact_id']
+
     if choice == correct:
         session['score'] += 1
         session['streak'] += 1
+
+        buckets[fact_id] = buckets.get(fact_id, 0) + 1
+
         flash("Ez az!", category='success')
     else:
         session['streak'] = 0
+        buckets[fact_id] = 0
         flash(f"Majdnem. Válasz: {correct}.", category='error')
+
+    session["question_buckets"] = buckets
     return redirect(url_for("show_question", exam=exam))
 
 
@@ -118,8 +131,10 @@ def set_cookie(response, max_age=one_year_seconds):
     # Check if variables are in place
     if not session.get('score', 0):
         session['score'] = 0
-    if not session.get('score', 0):
+    if not session.get('streak', 0):
         session['streak'] = 0
+    if not session.get('question_buckets', {}):
+        session["question_buckets"] = {}
 
     # If cookie not, set it
     browser_id = str(uuid.uuid4())
