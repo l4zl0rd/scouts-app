@@ -44,4 +44,4 @@ def main(args: list):
 
 
 if __name__ == '__main__':
-    main(sys.argv) #./csv_to_json.py ../content/facts.csv ../scouts_quiz/data/facts.jsonl
+    main(sys.argv) # ./csv_to_json.py ../content/facts.csv ../scouts_quiz/data/facts.jsonl

@@ -16,15 +16,20 @@
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #f8f9fa;
     margin: 0;
     color: #212529;
     font-size: 20px;
+    background-image: url("cserkesz_wallpaper.png");
+    background-repeat: repeat;
+    background-size: 300px 300px;
 }
 
 .content_padding {
-    padding: 0 100px;
+    margin: 30px 120px;
+    padding: 25px 50px;
     line-height:25px;
+    background-color: #f8f9fa;
+    box-shadow: 5px 5px 15px 5px rgba(0, 0, 0, 0.3);
 }
 
 h1 {
@@ -42,9 +47,21 @@ h4 {
     font-weight: bold;
 }
 
+h5 {
+    color: #212529;
+    text-align: left;
+    font-size: 23px;
+    font-weight: normal;
+}
+
 p {
     text-align: left;
     color: #212529;
+}
+
+nav a {
+    color: #d6f2df;
+    text-decoration: none;
 }
 
 a {
@@ -60,10 +77,10 @@ nav {
     width: 100%;
     text-align: left;
     box-sizing: border-box;
-    padding: 10px 15px;
-    background-color: #b8ceff;
+    padding: 10px 20px;
+    background-color: #2d522b;
     font-size: 17px;
-    outline: 2px solid #a0b0e0;
+    outline: 2px solid #163821;
 }
 
 .flex {
@@ -97,4 +114,10 @@ nav {
 .dot:hover {
   transform: translate(-50%, -50%) scale(1.4);
   background: orange;
+}
+
+input[type="text"] {
+  box-sizing: border-box;
+  height: 50px;
+  padding: 10px;
 }

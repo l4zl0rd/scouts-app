@@ -2,11 +2,23 @@
 
 from __init__ import app
 from flask import render_template, request, session, flash, redirect, make_response, url_for
-from dbutil import get_fact, get_fact_distractors_question_type, get_random_fact_id, randomize_order_of_answers
+from dbutil import get_fact, get_question, get_random_fact_id, seperate_choices
 import uuid
+from random import shuffle
 
 
 one_year_seconds = 60*60*24*365
+
+
+map_type_to_answer = {
+    'MAP_CITIES' : 'city_map.png',
+    'MAP_WATER' : 'water_map.png',
+    'MAP_PEAKS' : 'peak_map.png',
+    'MAP_MOUNTAIN_RANGES' : 'range_map.png',
+    'MAP_COUNTRIES' : 'country_map.png',
+    'MAP_LANDSCAPES' : 'landscape_map.png',
+    'MAP_REGIONS' : 'region_map.png'
+}
 
 
 @app.route("/")
@@ -22,17 +34,31 @@ def about():
 @app.route("/fact/<string:fact_id>")
 def show_fact(fact_id: str):
     fact = get_fact(fact_id)
-    #flash("", category='hidden')
     return render_template("fact.html", fact=fact)
 
 
 @app.route("/question/<string:exam>")
 def show_question(exam: str):
-    fact_distractors_question_type = get_fact_distractors_question_type(get_random_fact_id(exam))
-    session['correct_answer'] = fact_distractors_question_type[1]
-    if fact_distractors_question_type[5] == "MC" or fact_distractors_question_type == "SA":
-        fact_distractors_question_type = randomize_order_of_answers(fact_distractors_question_type)
-    return render_template("question.html", fact_and_distractors=fact_distractors_question_type, question_type=fact_distractors_question_type[5], exam=exam, score=session['score'], streak=session['streak'])
+    question_details = get_question(get_random_fact_id(exam))
+    question_type = question_details[0]
+    question = question_details[1]
+    choices = question_details[2:]
+    session['question_type'] = question_type
+
+    if question_type == "MC":
+        session['correct_answer'] = question_details[2]
+        shuffle(choices)
+        return render_template("question.html", question=question, choices=choices, question_type=question_type, exam=exam, score=session['score'], streak=session['streak'])
+    elif question_type == 'SA':
+        choices = seperate_choices(choices)
+        shuffle(choices)
+        session['correct_answer'] = seperate_choices([question_details[2]])
+        return render_template("question.html", question=question, choices=choices, question_type=question_type, exam=exam, score=session['score'], streak=session['streak'])
+    else:
+        session['correct_answer'] = question_details[2]
+        return render_template("question.html", question=question, question_type=question_type, exam=exam, score=session['score'], streak=session['streak'])
+        
+    
 
 
 @app.route("/question/<string:exam>/resultMC", methods=['POST'])
@@ -49,9 +75,8 @@ def process_MC(exam: str):
     return redirect(url_for("show_question", exam=exam))
 
 
-@app.route("/question/<string:exam>/resultMAP", methods=['POST'])
-def process_MAP(exam: str):
-    choice = request.args.get('name', '')
+@app.route("/question/<string:exam>/resultMAP/<string:choice>", methods=['GET'])
+def process_MAP(exam: str, choice: str):
     correct = session.pop('correct_answer')
     if choice == correct:
         session['score'] += 1
@@ -60,9 +85,22 @@ def process_MAP(exam: str):
         return redirect(url_for("show_question", exam=exam))
     else:
         session['streak'] = 0
-        flash(f"Majdnem. Válasz: {correct}.", category='error')
-        return render_template("correct_map.html", answer_map_name=request.args.get('map_type', ''), exam=exam)
+        flash(f"Majdnem. Jelölted: {choice}. Válasz: {correct}.", category='error')
+        return render_template("correct_map.html", map_type=map_type_to_answer.get(session['question_type']), exam=exam)
 
+
+@app.route("/question/<string:exam>/resultSA", methods=['POST'])
+def process_SA(exam: str):
+    choices = request.form.getlist("choice")
+    correct = session.pop('correct_answer')
+    if sorted(choices) == sorted(correct):
+        session['score'] += 1
+        session['streak'] += 1
+        flash("Ez az!", category='success')
+    else:
+        session['streak'] = 0
+        flash(f"Majdnem. Válasz: {', '.join(correct)}.", category='error')
+    return redirect(url_for("show_question", exam=exam))
 
 
 @app.after_request
