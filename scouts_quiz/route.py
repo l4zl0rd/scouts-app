@@ -1,12 +1,12 @@
 #!/usr/bin/env python3 
 
-from __init__ import app
-from flask import render_template, request, redirect, make_response, url_for
-from facts import get_fact, get_question, get_random_fact_id, seperate_choices, facts_cache
-from stats import get_session, record_success, record_failure
-from ui import success, failure
 import uuid
 from random import shuffle
+from flask import render_template, request, redirect, make_response, url_for
+from . import app
+from .facts import get_fact, get_question, get_random_fact_id, seperate_choices, facts_cache
+from .stats import get_session, record_success, record_failure
+from .ui import success, failure
 
 
 one_year_seconds = 60*60*24*365
