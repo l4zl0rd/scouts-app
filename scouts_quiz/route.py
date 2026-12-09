@@ -131,11 +131,10 @@ def set_cookie(response, max_age=one_year_seconds):
     return response
 
 
-@app.route("/forget_me")
+@app.route("/forget_me", methods=["POST"])
 def delete_my_cookie():
     session = get_session()
     response = make_response(redirect(url_for('root')))
     response.delete_cookie('scout_cookie', path="/")
     session.clear() 
-    set_cookie(response)
     return response
