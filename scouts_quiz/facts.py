@@ -4,59 +4,83 @@ import random
 import json
 
 
-def get_fact(fact_id: str):
+def load_cache():
+    """ Load facts into cache, avoid rereading file """
+    d = {}
     with open("data/facts.jsonl", mode='r', encoding='utf-8') as f:
         for line in f:
             j = json.loads(line)
-            if j.get("id") == fact_id:
-                return j.get("question_hu"), j.get("answer_hu")
+            id = j["id"]
+            d[id] = j
+    return d
+
+
+# Load cache on program startup
+facts_cache = load_cache()
+
+
+def get_fact(fact_id: str):
+    fact = facts_cache.get(fact_id)
+
+    if fact is None:
+        return None
+
+    return fact.get("question_hu"), fact.get("answer_hu")
 
 
 def get_question(fact_id: str):
-    with open("data/facts.jsonl", mode='r', encoding='utf-8') as f:
-            for line in f:
-                j = json.loads(line)
-                if j.get("id") == fact_id:
-                    question = [j.get("question_hu")]
-                    answer = [j.get("answer_hu")]
-                    question_type = [j.get("question_type")]
-                    if question_type == ["MC"] or question_type == ["SA"]:
-                        distractors = [j.get("distractor_1_hu"),j.get("distractor_2_hu"),j.get("distractor_3_hu")]
-                    else:
-                        distractors = []
-                    return question_type + question + answer + distractors
-    return None
+    
+    fact = facts_cache.get(fact_id)
+
+    if fact is None:
+        return None
+
+    question_type = fact.get("question_type")
+    question = fact.get("question_hu")
+    answer = fact.get("answer_hu")
+
+    result = [question_type, question, answer]
+
+    if question_type in ("MC", "SA"):
+        result.extend([
+            fact.get("distractor_1_hu"),
+            fact.get("distractor_2_hu"),
+            fact.get("distractor_3_hu")
+        ])
+
+    return result
 
 
-def get_random_fact_id(exam: str, buckets: dict):
-    selected = None
-    total_weight = 0
+def get_random_fact_id(exam: str, buckets: dict) -> str:
+    candidates = []
 
-    with open("data/facts.jsonl", mode='r', encoding='utf-8') as f:
-        for line in f:
-            j = json.loads(line)
+    for fact_id, fact in facts_cache.items():
+        if fact.get("exam") != exam:
+            continue
 
-            if j.get("exam") != exam:
-                continue
-            
-            fact_id = j.get("id")
-            bucket = buckets.get(fact_id, 0)
-            bucket = min(max(bucket, 0), 4)  # Add a cap on the weights
-            weight = 1 / (2 ** bucket)
+        bucket = buckets.get(fact_id, 0)
+        bucket = min(max(bucket, 0), 4)
 
-            total_weight += weight
+        weight = 1 / (2 ** bucket)
+        candidates.append((fact_id, weight))
 
-            if random.random() < weight / total_weight:
-                selected = fact_id
-    return selected
+    if not candidates:
+        return None
+
+    return random.choices(
+        [item[0] for item in candidates],
+        weights=[item[1] for item in candidates],
+        k=1
+    )[0]
 
 
 def get_exam_from_id(fact_id: str):
-    with open("data/facts.jsonl", mode='r', encoding='utf-8') as f:
-        for line in f:
-            j = json.loads(line)
-            if j.get("id") == fact_id:
-                return j.get("exam")
+    fact = facts_cache.get(fact_id)
+
+    if fact is None:
+        return None
+
+    return fact.get("exam")
 
 
 def seperate_choices(choices):
