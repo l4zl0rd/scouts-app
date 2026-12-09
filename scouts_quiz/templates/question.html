@@ -7,9 +7,8 @@
     <p>Futam: {{ streak }}</p>
 </div>
 
-<h4>Kerdés:</h4>
+<h4>Kérdés:</h4>
 <h5>{{ question }}</h5>
-<br>
 
 
 {% if question_type == "MC" %} <!-- Multiple choice questions -->
@@ -23,7 +22,7 @@
 
 
 {% elif question_type == "FRQ" %} <!-- Writing questions - save for last -->
-<p>Kerdés mostanáig nem muködik</p>
+<p>Kérdés még nem müködik</p>
 <input type="text" id="name" name="name" required minlength="4" maxlength="8" size="100" />
 <br><br>
 <a href="{{ url_for('show_question', exam=exam)}}">Tovább</a>
@@ -39,7 +38,7 @@
 </form>
 
 {% elif question_type[0:3] == "MAP" %} <!-- Map questions -->
-    <p>Kerdés mostanáig nem muködik</p> <br>
+    <p>Kérdés még nem müködik</p> <br>
     <a href="{{ url_for('show_question', exam=exam)}}">Tovább</a>
 
     {% if question_type == "MAP_CITIES" %}
