@@ -1,9 +1,10 @@
 #!/usr/bin/env python3 
 
 from __init__ import app
-from flask import render_template, request, flash, redirect, make_response, url_for
+from flask import render_template, request, redirect, make_response, url_for
 from facts import get_fact, get_question, get_random_fact_id, seperate_choices
-from stats import get_session
+from stats import get_session, record_success, record_failure
+from ui import success, failure
 import uuid
 from random import shuffle
 
@@ -68,51 +69,47 @@ def show_question(exam: str):
         
 
 @app.route("/question/<string:exam>/resultMC", methods=['POST'])
-def process_MC(exam: str):
+def process_multi_choice(exam: str):
     session = get_session()
     correct = session.pop('correct_answer')
     fact_id = session['fact_id']
 
     if request.form.get("choice") == correct:
-        session['score'] += 1
-        session['streak'] += 1
-        session['question_buckets'][fact_id] = session['question_buckets'].get(fact_id, 0) + 1
-        flash("Ez az!", category='success')
+        record_success(fact_id)
+        success("Ez az!")
     else:
-        session['streak'] = 0
-        session['question_buckets'][fact_id] = 0
-        flash(f"Majdnem. Válasz: {correct}.", category='error')
+        record_failure(fact_id)
+        failure(f"Majdnem. Válasz: {correct}.")
 
     return redirect(url_for("show_question", exam=exam))
 
 
 @app.route("/question/<string:exam>/resultMAP/<string:choice>", methods=['GET'])
-def process_MAP(exam: str, choice: str):
+def process_map(exam: str, choice: str):
     session = get_session()
     correct = session.pop('correct_answer')
     if choice == correct:
-        session['score'] += 1
-        session['streak'] += 1
-        flash("Ez az!", category='success')
+        record_success(session['fact_id'])
+        success("Ez az!")
         return redirect(url_for("show_question", exam=exam))
     else:
-        session['streak'] = 0
-        flash(f"Majdnem. Jelölted: {choice}. Válasz: {correct}.", category='error')
+        record_failure(session['fact_id'])
+        failure(f"Majdnem. Jelölted: {choice}. Válasz: {correct}.")
         return render_template("correct_map.html", map_type=map_type_to_answer.get(session['question_type']), exam=exam)
 
 
 @app.route("/question/<string:exam>/resultSA", methods=['POST'])
-def process_SA(exam: str):
+def process_select_all(exam: str):
     session = get_session()
     choices = request.form.getlist("choice")
     correct = session.pop('correct_answer')
     if sorted(choices) == sorted(correct):
-        session['score'] += 1
-        session['streak'] += 1
-        flash("Ez az!", category='success')
+        record_success(session['fact_id'])
+        success("Ez az!")
     else:
-        session['streak'] = 0
-        flash(f"Majdnem. Válasz: {', '.join(correct)}.", category='error')
+        record_failure(session['fact_id'])
+        failure(f"Majdnem. Válasz: {', '.join(correct)}.")
+
     return redirect(url_for("show_question", exam=exam))
 
 

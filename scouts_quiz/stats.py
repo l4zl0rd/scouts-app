@@ -19,3 +19,16 @@ def get_session():
             session[k] = v
 
     return session
+
+
+def record_success(fact_id: str) -> None:
+    session["score"] += 1
+    session["streak"] += 1
+    session["question_buckets"][fact_id] = (
+        session["question_buckets"].get(fact_id, 0) + 1
+    )
+
+
+def record_failure(fact_id: str) -> None:
+    session["streak"] = 0
+    session["question_buckets"][fact_id] = 0
