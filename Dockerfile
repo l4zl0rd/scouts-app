@@ -12,4 +12,4 @@ RUN pip install --no-cache-dir -r requirements.txt
 COPY scout_study/ scout_study/
 
 # Cloud Run tells the container which port to listen on via $PORT.
-CMD exec gunicorn --bind :$PORT --workers 1 --threads 8 --timeout 0 scout_study:app
+CMD exec gunicorn --bind :$PORT --workers 1 --threads 8 --timeout 0 scouts_quiz:app
