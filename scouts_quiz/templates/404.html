@@ -3,4 +3,10 @@
 {% block content %}
 <h4>Error</h4>
 <p>Hoppá, úgy tűnik, ez az oldal nem létezik.</p>
+<br>
+{% if fact %}
+<p>Probléma: Nincs {fact} Kérdés.</p>
+{% elif exam %}
+<p>Probléma: Nincs {fact} Vizsga.</p>
+{% endif %}
 {% endblock %}

@@ -37,7 +37,7 @@ def about():
 def show_fact(fact_id: str):
     fact = get_fact(fact_id)
     if not fact:
-        return render_template("404.html", fact=fact)
+        return render_template("404.html", fact=fact_id)
     return render_template("fact.html", fact=fact)
 
 
@@ -46,6 +46,8 @@ def show_question(exam: str):
     session = get_session()
 
     fact_id = get_random_fact_id(exam, session["question_buckets"])
+    if not fact_id:
+        return render_template("404.html", exam=exam)
     question_details = get_question(fact_id)
     question_type = question_details[0]
     question = question_details[1]
