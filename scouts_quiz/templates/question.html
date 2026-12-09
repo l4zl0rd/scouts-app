@@ -34,6 +34,7 @@
     {% for choice in choices %}
     <label><input type='checkbox' name="choice" value="{{ choice }}">{{ choice }}</label><br>
     {% endfor %}
+    <br>
     <button type="submit">Beküldés</button>
 </form>
 
@@ -93,5 +94,7 @@
     
 
 {% endif %}
+
+<br>
 
 {% endblock %}
