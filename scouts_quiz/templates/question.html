@@ -13,7 +13,7 @@
 
 
 {% if question_type == "MC" %} <!-- Multiple choice questions -->
-<form method="POST" action="{{ url_for('process_MC', exam=exam) }}" >
+<form method="POST" action="{{ url_for('process_multi_choice', exam=exam) }}" >
   <label><input type="radio" name="choice" value="{{ choices[0] }}">{{ choices[0] }}</label><br>
   <label><input type="radio" name="choice" value="{{ choices[1] }}">{{ choices[1] }}</label><br>
   <label><input type="radio" name="choice" value="{{ choices[2] }}">{{ choices[2] }}</label><br>
@@ -30,7 +30,7 @@
 
 
 {% elif question_type == "SA" %} <!-- Select all questions -->
-<form method="POST" action="{{ url_for('process_SA', exam=exam) }}" >
+<form method="POST" action="{{ url_for('process_select_all', exam=exam) }}" >
     {% for choice in choices %}
     <label><input type='checkbox' name="choice" value="{{ choice }}">{{ choice }}</label><br>
     {% endfor %}
@@ -46,49 +46,49 @@
     <div class="map-container">
     <img src="{{ url_for('static', filename='blank_city_map.png') }}" alt="Blank City Map">
 
-    <a class="dot" href="{{ url_for('process_MAP', exam='/ŐV', choice='Budapest') }}" style="top: 35%; left: 78%;"></div>
+    <a class="dot" href="{{ url_for('process_map', exam='/ŐV', choice='Budapest') }}" style="top: 35%; left: 78%;"></div>
     </div>
 
     {% elif question_type == "MAP_WATER" %}
     <div class="map-container">
     <img src="{{ url_for('static', filename='blank_water_map.png') }}" alt="Blank Water Map">
 
-    <a class="dot" href="{{ url_for('process_MAP', exam='/ŐV', choice='Duna') }}" style="top: 35%; left: 78%;"></div>
+    <a class="dot" href="{{ url_for('process_map', exam='/ŐV', choice='Duna') }}" style="top: 35%; left: 78%;"></div>
     </div>
 
     {% elif question_type == "MAP_PEAKS" %}
     <div class="map-container">
     <img src="{{ url_for('static', filename='blank_peak_map.png') }}" alt="Blank Mountain Peak Map">
 
-    <a class="dot" href="{{ url_for('process_MAP', exam='/ŐV', choice='Bükk') }}" style="top: 35%; left: 78%;"></div>
+    <a class="dot" href="{{ url_for('process_map', exam='/ŐV', choice='Bükk') }}" style="top: 35%; left: 78%;"></div>
     </div>
 
     {% elif question_type == "MAP_MOUNTAIN_RANGES" %}
     <div class="map-container">
     <img src="{{ url_for('static', filename='blank_range_map.png') }}" alt="Blank Mountain Range Map">
 
-    <a class="dot" href="{{ url_for('process_MAP', exam='/ŐV', choice='Budapest') }}" style="top: 35%; left: 78%;"></div>
+    <a class="dot" href="{{ url_for('process_map', exam='/ŐV', choice='Budapest') }}" style="top: 35%; left: 78%;"></div>
     </div>
 
     {% elif question_type == "MAP_COUNTRIES" %}
     <div class="map-container">
     <img src="{{ url_for('static', filename='blank_country_map.png') }}" alt="Blank Country Map">
 
-    <a class="dot" href="{{ url_for('process_MAP', exam='/ŐV', choice='Ausztria') }}" style="top: 35%; left: 78%;"></div>
+    <a class="dot" href="{{ url_for('process_map', exam='/ŐV', choice='Ausztria') }}" style="top: 35%; left: 78%;"></div>
     </div>
 
     {% elif question_type == "MAP_LANDSCAPES" %}
     <div class="map-container">
     <img src="{{ url_for('static', filename='blank_landscape_map.png') }}" alt="Blank Landscape Map">
 
-    <a class="dot" href="{{ url_for('process_MAP', exam='/ŐV', choice='Alföld') }}" style="top: 35%; left: 78%;"></div>
+    <a class="dot" href="{{ url_for('process_map', exam='/ŐV', choice='Alföld') }}" style="top: 35%; left: 78%;"></div>
     </div>
 
     {% elif question_type == "MAP_REGIONS" %}
     <div class="map-container">
     <img src="{{ url_for('static', filename='blank_region_map.png') }}" alt="Blank Region Map">
 
-    <a class="dot" href="{{ url_for('process_MAP', exam='/ŐV', choice='Szëkelyföld') }}" style="top: 35%; left: 78%;"></div>
+    <a class="dot" href="{{ url_for('process_map', exam='/ŐV', choice='Szëkelyföld') }}" style="top: 35%; left: 78%;"></div>
     </div>
     {% endif %}
     
