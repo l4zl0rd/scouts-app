@@ -36,6 +36,8 @@ def about():
 @app.route("/fact/<string:fact_id>")
 def show_fact(fact_id: str):
     fact = get_fact(fact_id)
+    if not fact:
+        return render_template("404.html", fact=fact)
     return render_template("fact.html", fact=fact)
 
 
