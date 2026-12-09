@@ -39,13 +39,17 @@ def show_fact(fact_id: str):
 
 @app.route("/question/<string:exam>")
 def show_question(exam: str):
-    fact_id = get_random_fact_id(exam, session.get("question_buckets", {}))
+    if not session.get("question_buckets", {}):
+        session["question_buckets"] = {}
+
+    fact_id = get_random_fact_id(exam, session["question_buckets"])
     question_details = get_question(fact_id)
     question_type = question_details[0]
     question = question_details[1]
     choices = question_details[2:]
     session['question_type'] = question_type
     session['fact_id'] = fact_id
+
     if fact_id not in session["question_buckets"]:
         session["question_buckets"][fact_id] = 0
 
