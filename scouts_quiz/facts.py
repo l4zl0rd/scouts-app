@@ -6,7 +6,7 @@ import json
 
 def get_fact(fact_id: str):
     with open("data/facts.jsonl", mode='r', encoding='utf-8') as f:
-        for line in f.readlines():
+        for line in f:
             j = json.loads(line)
             if j.get("id") == fact_id:
                 return j.get("question_hu"), j.get("answer_hu")
@@ -14,7 +14,7 @@ def get_fact(fact_id: str):
 
 def get_question(fact_id: str):
     with open("data/facts.jsonl", mode='r', encoding='utf-8') as f:
-            for line in f.readlines():
+            for line in f:
                 j = json.loads(line)
                 if j.get("id") == fact_id:
                     question = [j.get("question_hu")]
@@ -53,7 +53,7 @@ def get_random_fact_id(exam: str, buckets: dict):
 
 def get_exam_from_id(fact_id: str):
     with open("data/facts.jsonl", mode='r', encoding='utf-8') as f:
-        for line in f.readlines():
+        for line in f:
             j = json.loads(line)
             if j.get("id") == fact_id:
                 return j.get("exam")
