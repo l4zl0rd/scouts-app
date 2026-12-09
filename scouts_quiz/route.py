@@ -135,3 +135,8 @@ def delete_my_cookie():
     response.delete_cookie('scout_cookie', path="/")
     session.clear() 
     return response
+
+
+@app.errorhandler(404)
+def not_found(e):
+    return render_template('404.html'), 404
