@@ -14,7 +14,7 @@ app.config["SECRET_KEY"] = secret_key
 
 
 if __name__ == "__main__":
-    from route import *
+    from . import route
     # Should we make port configurable? Set it in the config and get it from there.
     # The config could get it from an env variable or from a yaml file
     app.run(port=8000)
