@@ -1,8 +1,9 @@
 #!/usr/bin/env python3 
 
 from __init__ import app
-from flask import render_template, request, session, flash, redirect, make_response, url_for
+from flask import render_template, request, flash, redirect, make_response, url_for
 from dbutil import get_fact, get_question, get_random_fact_id, seperate_choices
+from stats import get_session
 import uuid
 from random import shuffle
 
@@ -39,8 +40,7 @@ def show_fact(fact_id: str):
 
 @app.route("/question/<string:exam>")
 def show_question(exam: str):
-    if not session.get("question_buckets", {}):
-        session["question_buckets"] = {}
+    session = get_session()
 
     fact_id = get_random_fact_id(exam, session["question_buckets"])
     question_details = get_question(fact_id)
@@ -66,12 +66,11 @@ def show_question(exam: str):
         session['correct_answer'] = question_details[2]
         return render_template("question.html", question=question, question_type=question_type, exam=exam, score=session['score'], streak=session['streak'])
         
-    
-
 
 @app.route("/question/<string:exam>/resultMC", methods=['POST'])
 def process_MC(exam: str):
     choice = request.form.get("choice")
+    session = get_session()
     correct = session.pop('correct_answer')
     buckets = session['question_buckets']
     fact_id = session['fact_id']
@@ -94,6 +93,7 @@ def process_MC(exam: str):
 
 @app.route("/question/<string:exam>/resultMAP/<string:choice>", methods=['GET'])
 def process_MAP(exam: str, choice: str):
+    session = get_session()
     correct = session.pop('correct_answer')
     if choice == correct:
         session['score'] += 1
@@ -123,6 +123,7 @@ def process_SA(exam: str):
 @app.after_request
 def set_cookie(response, max_age=one_year_seconds):
     cookie_set = False
+    session = get_session()
 
     # Check if this is a browser
     if 'browser_id' in session:
@@ -131,14 +132,6 @@ def set_cookie(response, max_age=one_year_seconds):
     # Check if cookie is already set
     if cookie_set:
         return response
-
-    # Check if variables are in place
-    if not session.get('score', 0):
-        session['score'] = 0
-    if not session.get('streak', 0):
-        session['streak'] = 0
-    if not session.get('question_buckets', {}):
-        session["question_buckets"] = {}
 
     # If cookie not, set it
     browser_id = str(uuid.uuid4())
