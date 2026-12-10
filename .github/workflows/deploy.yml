@@ -15,6 +15,7 @@ env:
   REGION: us-central1
   SERVICE: scouts-app
   IMAGE: us-central1-docker.pkg.dev/${{ vars.GCP_PROJECT_ID }}/scouts-app/scouts-app:${{ github.sha }}
+  SECRET_KEY: ${{ secrets.SECRET_NAME }}
 
 jobs:
   test-build-deploy:
