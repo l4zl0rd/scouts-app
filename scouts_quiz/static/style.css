@@ -98,6 +98,25 @@ nav button:hover {
   text-decoration: underline;
 }
 
+button {
+  background: #2d522b;
+  border: #163821;
+  outline: none;
+  cursor: pointer;
+  color: #d6f2df;
+  font-size: 20px;
+  width: auto+5px;
+  height: auto+5px;
+  border-radius: 5%;
+  box-shadow: 0 2px 4px darkslategray;
+  transition: all 0.2s ease;
+}
+
+button:active {
+ box-shadow: 0 0 2px darkslategray;
+ transform: translateY(2px);
+}
+
 .flex {
   display: flex;
   gap: 20px;
@@ -137,4 +156,37 @@ input[type="text"] {
   box-sizing: border-box;
   height: 50px;
   padding: 10px;
+}
+
+.exam-options {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 2rem;
+}
+
+.exam-card {
+    display: block;
+    flex: 1;
+    min-width: 220px;
+    max-width: 350px;
+    padding: 2rem;
+    border-radius: 12px;
+    background: #e4efe4;
+    color: inherit;
+    text-decoration: none;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.exam-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+    text-decoration: none;
+}
+
+.exam-card span {
+    display: inline-block;
+    margin-top: 1rem;
+    font-weight: bold;
 }

@@ -5,9 +5,20 @@
 <p>Üdvözöljük a Cserkész Vizsga App-re.</p>
 <p>To get english translations, click on the translation icon in the search bar and select "English".</p>
 
-<ul>
-    <li><a href="{{ url_for('show_question', exam='/ŐV') }}">ŐV Vizsga Gyakorlat</a> </li>
-    <li><a href="{{ url_for('root') }}">ST Vizsga Gyakorlat</a></li> <!-- bring to home page for now -->
-</ul>
+<div class="exam-options">
+    <a href="{{ url_for('show_question', exam='ŐV') }}"
+        class="exam-card">
+        <h2>ŐV Vizsga</h2>
+        <p>Gyakorolj az ŐV vizsgára!</p>
+        <span>Gyakorlás →</span>
+    </a>
+
+    <a href="{{ url_for('show_question', exam='ST') }}"
+        class="exam-card">
+        <h2>ST Vizsga</h2>
+        <p>Gyakorolj az ST vizsgára!</p>
+        <span>Gyakorlás →</span>
+    </a>
+</div>
 
 {% endblock %}
