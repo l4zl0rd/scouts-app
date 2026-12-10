@@ -15,82 +15,98 @@
 }
 
 body {
-    font-family: Arial, sans-serif;
-    margin: 0;
-    color: #212529;
-    font-size: 20px;
-    background-image: url("cserkesz_wallpaper.png");
-    background-repeat: repeat;
-    background-size: 300px 300px;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  color: #212529;
+  font-size: 20px;
+  background-image: url("cserkesz_wallpaper.png");
+  background-repeat: repeat;
+  background-size: 300px 300px;
 }
 
 .content_padding {
-    margin: 30px 120px;
-    padding: 25px 50px;
-    line-height:25px;
-    background-color: #f8f9fa;
-    box-shadow: 5px 5px 15px 5px rgba(0, 0, 0, 0.3);
+  margin: 30px 120px;
+  padding: 25px 50px;
+  line-height: 25px;
+  background-color: #f8f9fa;
+  box-shadow: 5px 5px 15px 5px rgba(0, 0, 0, 0.3);
 }
 
 h1 {
-    color: #212529;
-    text-align: center;
-    font-size: 40px;
-    margin-top: 30px;
-    font-weight: bold;
+  color: #212529;
+  text-align: center;
+  font-size: 40px;
+  margin-top: 30px;
+  font-weight: bold;
 }
-    
+
 h4 {
-    color: #212529;
-    text-align: left;
-    font-size: 25px;
-    font-weight: bold;
+  color: #212529;
+  text-align: left;
+  font-size: 25px;
+  font-weight: bold;
 }
 
 h5 {
-    color: #212529;
-    text-align: left;
-    font-size: 23px;
-    font-weight: normal;
+  color: #212529;
+  text-align: left;
+  font-size: 23px;
+  font-weight: normal;
 }
 
 p {
-    text-align: left;
-    color: #212529;
+  text-align: left;
+  color: #212529;
 }
 
 nav a {
-    color: #d6f2df;
-    text-decoration: none;
+  color: #d6f2df;
+  text-decoration: none;
 }
 
 a {
-    color: #004080;
-    text-decoration: none;
+  color: #004080;
+  text-decoration: none;
 }
 
 a:hover {
-    text-decoration: underline;
+  text-decoration: underline;
 }
 
 nav {
-    width: 100%;
-    text-align: left;
-    box-sizing: border-box;
-    padding: 10px 20px;
-    background-color: #2d522b;
-    font-size: 17px;
-    outline: 2px solid #163821;
+  width: 100%;
+  text-align: left;
+  box-sizing: border-box;
+  padding: 10px 20px;
+  background-color: #2d522b;
+  font-size: 17px;
+  outline: 2px solid #163821;
+}
+
+nav button {
+  background: transparent;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  color: #d6f2df;
+  font-size: 17px;
+  width: auto;
+  height: auto;
+}
+
+nav button:hover {
+  text-decoration: underline;
 }
 
 .flex {
-    display: flex;
-    gap: 20px;
+  display: flex;
+  gap: 20px;
 }
 
 .map-container {
   position: relative;
-  display: inline-block;  /* shrink-wrap to the image */
+  display: inline-block;
+  /* shrink-wrap to the image */
 }
 
 .map-container img {
@@ -107,7 +123,8 @@ nav {
   background: red;
   border: 2px solid white;
   cursor: pointer;
-  transform: translate(-50%, -50%);  /* center the dot on the coordinate */
+  transform: translate(-50%, -50%);
+  /* center the dot on the coordinate */
   transition: transform 0.2s;
 }
 
