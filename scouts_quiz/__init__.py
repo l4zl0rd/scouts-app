@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 
-from flask import Flask
 import os
+from flask import Flask
 
 
 app = Flask("scouts_quiz")
@@ -14,9 +14,9 @@ if not secret_key:
 app.config["SECRET_KEY"] = secret_key
 app.config["PORT"] = app_port
 
+from . import route
 
 if __name__ == "__main__":
-    from . import route
     # Should we make port configurable? Set it in the config and get it from there.
     # The config could get it from an env variable or from a yaml file
     app.run(port=app_port)
