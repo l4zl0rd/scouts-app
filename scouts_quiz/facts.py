@@ -2,12 +2,17 @@
 
 import random
 import json
+from pathlib import Path
+
+MY_FILE = Path(__file__).resolve()
+MY_DIR = MY_FILE.parent
+FACTS_FILE = MY_DIR / "data" / "facts.jsonl"
 
 
 def load_cache():
     """ Load facts into cache, avoid rereading file """
     d = {}
-    with open("data/facts.jsonl", mode='r', encoding='utf-8') as f:
+    with open(FACTS_FILE, mode='r', encoding='utf-8') as f:
         for line in f:
             j = json.loads(line)
             id = j["id"]
