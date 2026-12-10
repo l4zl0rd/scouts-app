@@ -9,7 +9,9 @@
         <div class="flex">
             <a href="{{ url_for('root') }}">Kezdőlap</a>
             <a href="{{ url_for('about') }}">Rólunk</a>
-            <a href="{{ url_for('delete_my_cookie') }}">Profil törlése</a>
+            <form action="{{ url_for('forget_me') }}" method="POST">
+                <button type="submit">Profil törlése</button>
+            </form>
         </div>
     </nav>
     <body>
