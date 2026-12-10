@@ -4,19 +4,12 @@
 from flask import session
 
 
-quiz_metadata = {
-    "score": 0,
-    "streak": 0,
-    "correct_answer": "",
-    "question_buckets": {}
-}
-
-
 def get_session():
     # Update session
-    for k, v in quiz_metadata.items():
-        if k not in session:
-            session[k] = v
+    session.setdefault("score", 0)
+    session.setdefault("streak", 0)
+    session.setdefault("correct_answer", "")
+    session.setdefault("question_buckets", {})
 
     return session
 
