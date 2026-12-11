@@ -165,8 +165,6 @@ question_type_to_item_type = {
 
 
 def get_empty_map_and_items(question_type: str):
-    print(f"Question type: {question_type!r}")
-    print(f"Available keys: {list(question_type_to_answer_map.keys())}")
     empty_map_name = "blank_" + question_type_to_answer_map.get(question_type)
     item_list=name_and_coords_on_map.get(empty_map_name)
     item_type = question_type_to_item_type[question_type]

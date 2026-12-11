@@ -2,7 +2,7 @@
 
 import uuid
 from random import shuffle
-from flask import render_template, request, redirect, make_response, url_for
+from flask import render_template, request, redirect, make_response, url_for, send_from_directory
 from . import app
 from .facts import get_fact, get_question, get_random_fact_id, seperate_choices, facts_cache
 from .stats import get_session, record_success, record_failure
@@ -131,6 +131,11 @@ def delete_my_cookie():
     response.delete_cookie('scout_cookie', path="/")
     session.clear() 
     return response
+
+
+@app.route('/favicon.ico')
+def favicon():
+    return send_from_directory(app.static_folder, 'scouts-app-favicon.png')   
 
 
 @app.errorhandler(404)
