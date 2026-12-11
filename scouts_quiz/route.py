@@ -13,17 +13,6 @@ from .map_handling import get_empty_map_and_items, question_type_to_answer_map
 one_year_seconds = 60*60*24*365
 
 
-map_type_to_answer = {
-    'MAP_CITIES' : 'city_map.png',
-    'MAP_WATER' : 'water_map.png',
-    'MAP_PEAKS' : 'peak_map.png',
-    'MAP_MOUNTAIN_RANGES' : 'range_map.png',
-    'MAP_COUNTRIES' : 'country_map.png',
-    'MAP_LANDSCAPES' : 'landscape_map.png',
-    'MAP_REGIONS' : 'region_map.png'
-}
-
-
 @app.route("/")
 def root():
     return render_template("welcome.html")
@@ -102,7 +91,7 @@ def process_map(exam: str, choice: str):
     else:
         record_failure(session['fact_id'])
         failure(f"Majdnem. Jelölted: {choice}. Válasz: {correct}.")
-        return render_template("correct_map.html", map_type=map_type_to_answer.get(session['question_type']), exam=exam)
+        return render_template("correct_map.html", map_type=question_type_to_answer_map.get(session['question_type']), exam=exam)
 
 
 @app.route("/question/<string:exam>/resultSA", methods=['POST'])
