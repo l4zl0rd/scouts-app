@@ -1,0 +1,173 @@
+name_and_coords_on_map = {  # Name of item, percent of the image from the left wall, percent away from the top wall.
+    "blank_city_map.png" : [
+        ['Sárospatak', 76.63, 17.78],
+        ['Tokaj', 74.48, 24.38],
+        ['Nyíregyháza', 78.45, 28.70],
+        ['Debrecen', 77.62, 40.38],
+        ['Miskolc', 67.05, 24.89],
+        ['Ózd', 60.94, 21.08],
+        ['Eger', 62.10, 30.48],
+        ['Salgotarján', 55.00, 24.64],
+        ['Esztergom', 42.11, 33.02],
+        ['Hódmezővásárhely', 61.27, 72.13],
+        ['Makó', 63.25, 77.98],
+        ['Szeged', 58.96, 76.20],
+        ['Kalocsa', 44.26, 68.32],
+        ['Székesfehérvár', 37.82, 49.27],
+        ['Tatabánya', 37.33, 38.35],
+        ['Panonhalma', 29.56, 39.11],
+        ['Győr', 28.08, 35.31],
+        ['Pápa', 25.43, 44.70],
+        ['Sopron', 15.36, 33.02],
+        ['Kőszeg', 15.52, 42.16],
+        ['Szombathely', 15.36, 47.75],
+        ['Veszprém', 10.74, 54.61],
+        ['Szentgotthárd', 31.21, 51.81],
+        ['Zalaegerszeg', 17.84, 58.42],
+        ['Nagykanizsa', 19.16, 68.83],
+        ['Kaposvár', 29.40, 72.64],
+        ['Szekszárd', 40.63, 73.40],
+        ['Pécs', 34.68, 81.28],
+        ['Budapest', 46.08, 41.40]
+    ],
+    "blank_outer_city_map.png" : [ 
+        ["Pozsony", 23.78, 28.75],
+        ["Kassa", 53.51, 21.25],
+        ["Ungvár", 61.6, 21.25],
+        ["Munkács", 65.07, 25],
+        ["Nagyvárad", 54.08, 29],
+        ["Marosvásárhely", 59.79, 44.26],
+        ["Kolosvár", 77.62, 56.76],
+        ["Szepsiszentgyörgy", 71.25, 52.01],
+        ["Temesvár", 88.19, 66.26],
+        ["Szabadka", 52.69, 70.26],
+        ["Újvidék", 42.28, 64.76],
+        ["Beregszász", 42.61, 77.26]
+    ],
+    "blank_country_map.png" : [
+        ['Ukrajna', 73.82, 18.65],
+        ['Románia', 70.69, 62.08],
+        ['Szerbia', 41.12, 81.46],
+        ['Horvátország', 13.87, 75.82],
+        ['Szlovénia', 2.81, 62.57],
+        ['Austria', 4.79, 37.79],
+        ['Szlovákia', 35.01, 22.33],
+        ['Csehország', 14.37, 8.34],
+        ['Lengyelország', 47.40, 3.19],
+        ['Bosznia-Hercegovina', 18.66, 93.73]
+    ],
+    "blank_water_map.png" : [
+        ['Morva', 17.23, 17.48],
+        ['Bodrog', 54.58, 19.63],
+        ['Garam', 29.06, 27.15],
+        ['Vág', 23.65, 27.83],
+        ['Kis-Duna', 19.64, 28.52],
+        ['Duna', 8.95, 30.18],
+        ['Hernád', 50.57, 31.15],
+        ['Ipoly', 34.20, 32.32],
+        ['Sajó', 45.09, 32.32],
+        ['Mosoni-Duna', 14.56, 32.91],
+        ['Tisza', 50.13, 56.45],
+        ['Tisza', 70.61, 32.32],
+        ['Lajta', 10.96, 34.96],
+        ['Fertő-tó', 12.75, 38.09],
+        ['Szamos', 67.47, 38.09],
+        ['Duna', 27.92, 38.38],
+        ['Tisza-tó', 46.09, 40.72],
+        ['Rábca', 17.37, 41.60],
+        ['Zagyva', 40.95, 43.85],
+        ['Rába', 14.76, 46.39],
+        ['Marcal', 19.64, 46.29],
+        ['Tarna', 45.09, 47.66],
+        ['Velencei-tó', 29.19, 47.85],
+        ['Berettyó', 51.77, 48.73],
+        ['Nagy-Szamos', 79.56, 47.32],
+        ['Rába', 14.96, 52.25],
+        ['Duna', 32.70, 57.13],
+        ['Zala', 14.83, 56.45],
+        ['Balaton', 21.64, 56.64],
+        ['Sió', 27.66, 56.35],
+        ['Körös', 45.76, 57.03],
+        ['Sebes-Körös', 54.44, 55.08],
+        ['Kis-Szamos', 72.81, 57.13],
+        ['Fekete-Körös', 60.73, 57.62],
+        ['Koppány', 23.38, 61.52],
+        ['Mura', 14.30, 63.38],
+        ['Dráva', 10.35, 66.31],
+        ['Kapos', 25.78, 66.02],
+        ['Maros', 45.29, 66.41],
+        ['Fehér-Körös', 64.67, 66.41],
+        ['Maros', 73.15, 68.36],
+        ['Maros', 52.97, 71.29],
+        ['Dráva', 24.38, 73.24],
+        ['Tisza', 40.46, 56.39],
+        ['Temes', 54.51, 78.12],
+        ['Duna', 38.61, 83.59],
+        ['Száva', 21.64, 85.16],
+        ['Olt', 77.09, 93.36],
+        ['Duna', 56.11, 96.78]
+    ],
+    "blank_range_map.png" : [
+        ['Északnyugati-Kárpátok', 39.80, 17.76],
+        ['Északkeleti-Kárpátok', 69.53, 20.96],
+        ['Keleti-Kárpátok', 91.17, 53.52],
+        ['Déli-Kárpátok', 69.70, 75.22],
+        ['Bükk', 48.39, 31.07],
+        ["Bakony", 28.57, 44.89],
+        ["Pilis", 36.83, 36.99],
+        ["Vértes", 33.36, 40.20],
+        ["Mátra", 45.09, 32.80],
+        ["Mecsek", 31.71, 61.66]
+    ],
+    "blank_landscape_map.png" : [
+        ["Északi-középhegység", 58.30, 27.18],
+        ["Dunántúli-középhegység", 33.69, 46.48],
+        ["Alpokalja", 16.02, 43.94],
+        ["Mecsek-hegység", 33.86, 79.25],
+        ["kisalföld", 25.76, 40.64],
+        ["Dunántúli-dombság", 24.11, 68.07],
+        ["Mezőföld", 40.63, 53.85],
+        ["Tiszántúl", 70.36, 51.05],
+        ["Alföld", 59.95, 54.35],
+        ["Duna-Tisza köze", 50.87, 63.24]
+    ],
+    "blank_region_map.png" : [
+        ["Erdélyi-medence", 79.60, 50.39],
+        ["Erdélyi-középhegység", 66.23, 59.20],
+        ["Partium", 60.61, 50.88],
+        ["Székelyföld", 80.27, 63.85],
+        ["Szerémség", 43.27, 81.71],
+        ["Bánát", 53.18, 80.97],
+        ["Bácska", 39.97, 70.70]
+    ]
+
+}
+
+question_type_to_answer_map = {
+    'MAP_CITIES' : 'city_map.png',
+    'MAP_OUTER_CITIES' : 'outer_city_map.png',
+    'MAP_WATER' : 'water_map.png',
+    'MAP_MOUNTAIN_RANGES' : 'range_map.png',
+    'MAP_COUNTRIES' : 'country_map.png',
+    'MAP_LANDSCAPES' : 'landscape_map.png',
+    'MAP_REGIONS' : 'region_map.png',
+}
+
+question_type_to_item_type = {
+    'MAP_CITIES' : 'Város',
+    'MAP_OUTER_CITIES' : 'Város',
+    'MAP_WATER' : 'Fólyo vagy tó - egy vagy több kijelölt pont',
+    'MAP_MOUNTAIN_RANGES' : 'Hegység',
+    'MAP_COUNTRIES' : 'Ország',
+    'MAP_LANDSCAPES' : 'Tájegység',
+    'MAP_REGIONS' : 'Történelmi és földrajzi tájegységek',
+}
+
+
+def get_empty_map_and_items(question_type: str):
+    print(f"Question type: {question_type!r}")
+    print(f"Available keys: {list(question_type_to_answer_map.keys())}")
+    empty_map_name = "blank_" + question_type_to_answer_map.get(question_type)
+    item_list=name_and_coords_on_map.get(empty_map_name)
+    item_type = question_type_to_item_type[question_type]
+    return empty_map_name, item_list, item_type

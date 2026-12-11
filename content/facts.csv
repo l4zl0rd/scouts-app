@@ -86,122 +86,184 @@ geo-ov-004,ŐV,Földrajz,Magyarország éghajlata:,Mérsékelt,Mediterrán,Óce�
 geo-ov-005,ŐV,Földrajz,Az ország éghajlatának két jellegzetessége igen kedvező a mezőgazdaságra. Melyek ezek?,"A napsugárzás (évi 2000 óra) és a csapadékmennyiség, amely elegendő a mezőgazdasági termékeknek",—,—,—,FRQ
 geo-ov-006,ŐV,Földrajz,Magyarország két legnagyobb folyója:,Duna és a Tisza,A Duna és a Rába,A Tisza és a Dráva,A Dráva és a Száva,MC
 geo-ov-007,ŐV,Földrajz,Közép-Európa legnagyobb édesvizű tava:,Balaton,A Fertő-tó,A Genfi-tó,Az Ohridi-tó,MC
-geo-ov-008,ŐV,Földrajz,"Jelöld be a következő folyókat és tavakat: Duna, Maros, Körös, Fertő-tó, Tisza, Szamos, Balaton.",Duna; Maros; Körös; Fertő-tó; Tisza; Szamos; Balaton,—,—,—,MAP_WATER
-geo-ov-009,ŐV,Földrajz,"Jelöld be a következő hegységeket: Bakony, Bükk, Pilis, Vértes, Mátra, Mecsek.",Bakony; Bükk; Pilis; Vértes; Mátra; Mecsek,—,—,—,MAP_PEAKS
-geo-ov-010,ŐV,Földrajz,Jelöld be a Magyarországgal határos országokat.,Ausztria; Szlovákia; Ukrajna; Románia; Szerbia; Horvátország; Szlovénia,—,—,—,MAP_COUNTRIES
-geo-ov-011,ŐV,Földrajz,A tananyagban szereplő kerekített becslés szerint körülbelül hány lakosa van Magyarországnak?,10 millió,"8,5 millió","9,2 millió","11,3 millió",MC
-geo-ov-012,ŐV,Földrajz,"A tananyagban szereplő becslés szerint körülbelül hány magyar él a Kárpát-medencében, Magyarország mai határain kívül?","2,1 millió","1,2 millió","3,5 millió",4 millió,MC
-geo-ov-013,ŐV,Földrajz,"A tananyagban szereplő becslés szerint körülbelül hány magyar él a Kárpát-medencén kívül, a világ más részein?","2,5 millió","1,5 millió",3 millió,"4,5 millió",MC
-geo-ov-014,ŐV,Földrajz,A tananyagban szereplő becslés szerint mennyi a világon élő magyarok összlétszáma?,"14,5 millió","12,5 millió","13,2 millió",16 millió,MC
-geo-ov-015,ŐV,Földrajz,"A 4. sz. térképen jelöld be Magyarország következő tájait: Alföld, Dunántúl, Duna-Tisza köze, Kisalföld, Mezőföld, Északi-középhegység, Dunántúli-középhegység, Dunántúli-dombság, Alpokalja, Mecsek-hegység.",Alföld; Dunántúl; Duna-Tisza köze; Kisalföld; Mezőföld; Északi-középhegység; Dunántúli-középhegység; Dunántúli-dombság; Alpokalja; Mecsek-hegység,—,—,—,MAP_LANDSCAPES
-geo-ov-016,ŐV,Földrajz,"A 4. sz. térképen jelöld be a következő városokat: Debrecen, Szombathely, Győr, Pécs, Budapest, Eger, Miskolc, Szeged.",Debrecen; Szombathely; Győr; Pécs; Budapest; Eger; Miskolc; Szeged,—,—,—,MAP_CITIES
-geo-ov-017,ŐV,Földrajz,Az Alföld ______ terület.,"Lapos, sík",Hegyvidéki,Dombos,Fennsíki,MC
-geo-ov-018,ŐV,Földrajz,A Tisza 19. századi szabályozása milyen munkákat foglalt magában? Jelöld meg az összes helyes választ!,A kanyargós Tiszán a folyókanyarulatok egy részét átvágták és a medret kiegyenesítették; A Tisza menti mocsaras területek egy részét lecsapolták.,"A Tiszán közlekedő hajók típusát szabályozták; Meghatározták, milyen halakat szabad halászni.",Nagy víztározókat építettek a folyón; Vízerőműveket építettek a Tiszán.,A Tisza teljes hosszát csatornává alakították; Megszüntették a folyó természetes vízjárását.,SA
-geo-ov-019,ŐV,Földrajz,Az Alföld ma termékeny mezőgazdasági terület. Nevezd meg négy fontos termékét!,"Gabonafélék (búza, kukorica); homoki szőlő; gyümölcs; fűszerpaprika; napraforgó",—,—,—,FRQ
-geo-ov-020,ŐV,Földrajz,Milyen iparágak jellemzőek az Alföldön? Nevezz meg legalább hármat!,Élelmiszeripar; könnyűipar; gyógyszergyártás; vegyipar,,,,FRQ
-geo-ov-021,ŐV,Földrajz,"Egy külföldi barátod Debrecenbe látogat. Nevezz meg legalább három híres debreceni nevezetességet vagy fontos intézményt, amelyet megmutatnál neki!",Református Nagytemplom; Debreceni Egyetem; Debreceni Református Kollégium,,,,FRQ
-geo-ov-022,ŐV,Földrajz,"Egyeteme és tudományos kutatóintézete van. A szép dóm (templom) előtt híres szabadtéri színházi előadásokat tartanak. Környékén kőolajat termelnek. Híres mezőgazdasági feldolgozóipara van (szalámi, paprika stb.). Hogy hívják ezt az alföldi várost?",Szeged,Debrecen,Kecskemét,Szolnok,MC
-geo-ov-023,ŐV,Földrajz,Hogy hívják Magyarország legmagasabb hegycsúcsát?,Kékes-tető,Galya-tető,Dobogókő,Zengő,MC
-geo-ov-024,ŐV,Földrajz,A tatárjárás után melyik király és felesége építtette a visegrádi Fellegvárat?,IV. Béla és Laszkarisz Mária királyné,I. Károly és Piast Erzsébet,Mátyás király és Beatrix királyné,Luxemburgi Zsigmond és Cillei Borbála,MC
-geo-ov-025,ŐV,Földrajz,A világhírű Aggteleki-cseppkőbarlang átnyúlik Magyarországról egészen a szomszédos ______-ba/-be.,Szlovákiába,Romániában,Ausztriában,Lengyelországban,MC
-geo-ov-026,ŐV,Földrajz,Miről híres a Tokaji-hegy és a Tokaj-Hegyalja?,Szőlőtermeléséről,Gyógyfürdőiről,Sólelőhelyeiről,Szénbányászatáról,MC
-geo-ov-027,ŐV,Földrajz,Az Északi-középhegység vidékén élnek a (kalotaszegiek) (matyók) (palócok) (székelyek) (göcsejiek). Húzd alá a helyes szót!,Palócok,Matyók,Székelyek,Kalotaszegiek,MC
-geo-ov-028,ŐV,Földrajz,"Az Északi-középhegység legfontosabb ipari központja, egyetemi város. Hogy hívják?",Miskolc,Eger,Salgótarján,Nyíregyháza,MC
-geo-ov-029,ŐV,Földrajz,"Itt van annak a várnak a romja, amelyet Dobó István és vitézei sikeresen megvédtek a törökök ellen. Hogy hívják ezt a várost?",Eger,Szigetvár,Kőszeg,Gyula,MC
-geo-ov-030,ŐV,Földrajz,Miről híres Sárospatak?,A Rákóczi-várról és a Református Kollégiumról,Az Egri várról és a Líceumról,A Pannonhalmi Főapátságról,A Zsolnay porcelángyárról,MC
-geo-ov-031,ŐV,Földrajz,Jelöld meg a helyes választ! A Dunántúl...,"Változatos: főleg dombvidék, de van benne középhegység és alföldi terület is",Teljesen sík alföldi terület.,Kizárólag magas hegyekből áll.,Csak homokos síkságokból áll.,MC
-geo-ov-032,ŐV,Földrajz,"A Kisalföldön a Duna több ágra szakad, és két nagy szigetet alkot. Hogy hívják ezt a két szigetet?",Csallóköz; Szigetköz,Margit-sziget; Csepel-sziget,Mohácsi-sziget; Szentendrei-sziget,Tihany; a Kopasz-sziget,MC
-geo-ov-033,ŐV,Földrajz,"A Kisalföldön van a Fertő-tó. Egyik része Magyarországon, a másik része __________ van.",Ausztriában,Szlovákiában,Szlovéniában,Horvátországban,MC
-geo-ov-034,ŐV,Földrajz,"A „Vizek városa” a Kisalföldön, a Mosoni-Duna mellett, a Rába és a Rábca torkolatának közelében fekszik. Melyik város ez?",Győr,Komárom,Mosonmagyaróvár,Esztergom,MC
-geo-ov-035,ŐV,Földrajz,"Feleúton Budapest és Bécs között van Magyarország egyik fontos ipari, kereskedelmi és közlekedési központja. Hogy hívják ezt a várost?",Győr,Sopron,Szombathely,Tatabánya,MC
-geo-ov-036,ŐV,Földrajz,A Kisalföld termékeny talajú és fejlett mezőgazdaságú terület. Sorold fel legalább négy fontos termékét!,Búza; árpa; kukorica; cukorrépa; szarvasmarha-tenyésztés; halászat,—,—,—,FRQ
-geo-ov-037,ŐV,Földrajz,"Géza fejedelem által alapított, 1100 éves apátság és iskola a Kisalföldön. Mi a neve?",Pannonhalma,A Tihanyi Apátság,A Bakonybéli Apátság,A Zirci Apátság,MC
-geo-ov-038,ŐV,Földrajz,"Az Alpokalján két éghajlati hatás befolyásolja a növényzetet: az Alpok közelsége és a mediterrán (földközi-tengeri) behatás. Ennek következtében több olyan növény van az Alpokalján, amely máshol Magyarországon kevésbé nő. Sorolj fel ezek közül legalább kettőt!",Ciklámen; havasi gyopár; lucfenyő; szelídgesztenye,—,—,—,FRQ
-geo-ov-039,ŐV,Földrajz,"Az Alpokalján fontos a szarvasmarha-tenyésztés és a tej-, hús- és bőripar. Miért van ez?","Mivel a sok esőtől dús legelők vannak, fejlett a szarvasmarhatartás",—,—,—,FRQ
-geo-ov-040,ŐV,Földrajz,"Ebben az alpokaljai városban ásatások által római kori romokat, maradványokat találtak. A város római neve Savaria volt. Ma hogy hívják?",Szombathely,Sopron,Kőszeg,Zalaegerszeg,MC
-geo-ov-041,ŐV,Földrajz,"Ez a város Trianon után eldöntötte, hogy Magyarországhoz akar tartozni. Ezért úgy ismerjük, hogy a „leghűségesebb város”:",Sopron,Szombathely,Kőszeg,Szentgotthárd,MC
-geo-ov-042,ŐV,Földrajz,Az Alpokalján fejlett faipar van. Miért van ez?,A lombos erdőségek miatt,—,—,—,FRQ
-geo-ov-043,ŐV,Földrajz,"1000 éves település vidéke, Szent István korabeli határőrök leszármazottai lakják. Hogy hívják ezt a vidéket?",Őrség,Göcsej,Sárköz,Hegyalja,MC
-geo-ov-044,ŐV,Földrajz,"Melyik városban található a mai Soproni Egyetem, amely 2017 előtt Nyugat-magyarországi Egyetem néven működött?",Sopron,Szombathely,Kőszeg,Győr,MC
-geo-ov-045,ŐV,Földrajz,A római korban Pannónia provincia a mai Magyarország melyik nagy tájegységének jelentős részét foglalta magában?,A Dunántúl nagy részét,Az Alföld nagy részét,Az Északi-középhegység nagy részét,A Tiszántúl nagy részét,MC
-geo-ov-046,ŐV,Földrajz,Melyik folyó alkotja a Dunántúl déli határát?,Dráva,Rába,Mura,Zala,MC
-geo-ov-047,ŐV,Földrajz,Legmagasabb csúcsa a Zengő. Mi ennek a hegységnek a neve?,Mecsek,Bakony,Vértes,Bükk,MC
-geo-ov-048,ŐV,Földrajz,Világhírű porcelángyár van Pécs városában. Hogy hívják?,Zsolnay porcelángyár,Herendi porcelángyár,Hollóházi porcelángyár,Aquincumi kerámiaműhely,MC
-geo-ov-049,ŐV,Földrajz,1367-ben itt alapította Nagy Lajos király Magyarország első egyetemét:,Pécs,Esztergom,Veszprém,Székesfehérvár,MC
-geo-ov-050,ŐV,Földrajz,"A Dráva mentén régen sokszor kiáradt a folyó, és mocsaras volt a vidék. Ezért a nép felhúzódott a magasabban fekvő területekre. Hogy hívják ezt az ősi vidéket?",Ormánság falvai,Őrség falvai,Sárköz falvai,Göcsej falvai,MC
-geo-ov-051,ŐV,Földrajz,"Bár Mezőföld a Dunától nyugatra, a Sió és a Duna között fekszik, földrajzilag az Alföld Dunántúlra átnyúló részének tekintjük. Melyik nagytájhoz soroljuk?",Alföldnek,Dunántúlnak,Kisalföldnek,Északi-középhegységnek,MC
-geo-ov-052,ŐV,Földrajz,Miről híres Herend?,Porcelángyáráról,Üveggyártásáról,Cipőgyártásáról,Textilgyártásáról,MC
-geo-ov-053,ŐV,Földrajz,"Melyik dunántúli város volt az Árpád-korban fontos királyi székhely, és ma elektronikai és szoftveriparáról is ismert?",Székesfehérvár,Esztergom,Veszprém,Sopron,MC
-geo-ov-054,ŐV,Földrajz,Magyarország római katolikus központja:,Esztergom,Eger,Székesfehérvár,Veszprém,MC
-geo-ov-055,ŐV,Földrajz,"„A királynék városa”, egyetemi, kulturális és gazdasági központ:",Veszprém,Székesfehérvár,Sopron,Győr,MC
-geo-ov-056,ŐV,Földrajz,Jelöld meg a Tihanyra igaz két állítást!,Tihany a Balatonba benyúló félsziget; Tihany környéke a szőlőtermesztésről és a helyi borról is ismert.,Bővizű vízesés található Tihanyban; Tihany a Tisza egyik szigete.,Tihany a Mátra egyik hegycsúcsa; Tihany a Duna partján fekszik.,Tihany a Velencei-tó egyik szigete; Tihany Magyarország legmagasabb hegycsúcsa.,SA
-geo-ov-057,ŐV,Földrajz,"A Balaton északi partján a vulkanikus talaj és a tóvíz különleges mikroklímát hozott létre, amely nagyon kedvez a ____ termesztésének.",Szőlő,Levendula,Búza,Alma,MC
-geo-ov-058,ŐV,Földrajz,Budapesten kilenc híd ível át a Dunán. Melyik épült először?,Lánchíd,Margit híd,Szabadság híd,Erzsébet híd,MC
-geo-ov-059,ŐV,Földrajz,Melyik város Magyarország üzleti és gazdasági központja?,Budapest,Debrecen,Győr,Szeged,MC
-geo-ov-060,ŐV,Földrajz,Melyik városban van a legtöbb egyetem?,Budapesten,Szeged,Debrecen,Pécs,MC
-geo-ov-061,ŐV,Földrajz,A budapesti nemzetközi repülőtérnek új neve van. Hogy hívják?,Liszt Ferenc,Bartók Béla,Kodály Zoltán,Erkel Ferenc,MC
-geo-ov-062,ŐV,Földrajz,London után hol épült az első európai földalatti vasút?,Budapest,Bécs,Prága,Berlin,MC
-geo-ov-063,ŐV,Földrajz,"Sorolj fel öt budapesti helyet, ahova külföldi barátodat elvinnéd!",Mátyás-templom; Margitsziget; Parlament; Szent István-bazilika; Városliget; Hősök tere,—,—,—,FRQ
-geo-ov-064,ŐV,Földrajz,Budapesten két nagyobb sziget van a Dunában. Hogy hívják őket?,Margit-sziget és Csepel-sziget,Szentendrei-sziget és Mohácsi-sziget,Hajógyári-sziget és Népsziget,Tihany és Margit-sziget,MC
-geo-ov-065,ŐV,Földrajz,A Kárpátok 1200 km (750 mérföld) hosszú hegyvonulatát négy részre osztjuk. Nevezd meg ezeket!,Északnyugati-Kárpátok; Északkeleti-Kárpátok; Keleti-Kárpátok; Déli-Kárpátok,—,—,—,FRQ
-geo-ov-066,ŐV,Földrajz,"Jelöld be az 5. sz. térképen a következőket: Északnyugati-Kárpátok, Északkeleti-Kárpátok, Keleti-Kárpátok, Déli-Kárpátok.",Északnyugati-Kárpátok; Északkeleti-Kárpátok; Keleti-Kárpátok; Déli-Kárpátok,—,—,—,MAP_MOUNTAIN_RANGES
-geo-ov-067,ŐV,Földrajz,A hagyományos honfoglalási elbeszélés szerint melyik hágón keltek át a magyarok a Kárpátokon?,A Vereckei-hágónál,A Tatár-hágónál,A Duklai-hágónál,A Tihuța-hágónál,MC
-geo-ov-068,ŐV,Földrajz,Hogy hívják a Kárpátok legmagasabb hegyvonulatát?,A Magas-Tátrának,Az Alacsony-Tátrának,A Fátrának,A Bihar-hegységnek,MC
-geo-ov-069,ŐV,Földrajz,Melyik szomszédos országban fekszik ma a Felvidék?,Szlovákiában,Ukrajnában,Romániában,Ausztriában,MC
-geo-ov-070,ŐV,Földrajz,"1536–1783 között a Magyar Királyság fővárosa, 1563–1830 között pedig koronázóvárosa volt. Mi a város magyar neve, és ma melyik országban található?","Pozsony, Szlovákia","Kassa, Szlovákia","Kolozsvár, Románia","Eszék, Horvátország",MC
-geo-ov-071,ŐV,Földrajz,"A térképen jelöld be a Vág folyót, amelyen a magyar cserkész híres vágí tutajútja történt.",Vág folyó,—,—,—,MAP_WATER
-geo-ov-072,ŐV,Földrajz,"A Felvidék keleti részén fekvő város, ahol Zrínyi Ilona és II. Rákóczi Ferenc vannak eltemetve. Hogy hívják a várost magyarul, és hol van?","Kassa, Szlovákia","Eperjes, Szlovákia","Munkács, Ukrajna","Ungvár, Ukrajna",MC
-geo-ov-073,ŐV,Földrajz,A térképen jelöld be Pozsonyt (Bratislava).,Pozsony (Bratislava),—,—,—,MAP_CITIES
-geo-ov-074,ŐV,Földrajz,Melyik szomszédos országban fekszik ma Kárpátalja?,Ukrajnában,Romániában,Szlovákiában,Lengyelországban,MC
-geo-ov-075,ŐV,Földrajz,"Kárpátalja magyarlakta vidékének legfontosabb városai Munkács, Ungvár és Beregszász. Jelöld be őket.",Munkács; Ungvár; Beregszász,—,—,—,MAP_CITIES
-geo-ov-076,ŐV,Földrajz,Melyik szomszédos országban fekszik ma Erdély?,Romániában,Szerbiában,Ukrajnában,Szlovákiában,MC
-geo-ov-077,ŐV,Földrajz,"A 6. sz. térképen jelöld be a következőket: Erdélyi-medence, Erdélyi-középhegység, Partium, Székelyföld.",Erdélyi-medence; Erdélyi-középhegység; Partium; Székelyföld,—,—,—,MAP_REGIONS
-geo-ov-078,ŐV,Földrajz,"A 6. sz. térképen jelöld be Erdély és a vele szomszédos történelmi tájak következő városait: Nagyvárad, Kolozsvár, Marosvásárhely, Sepsiszentgyörgy és Temesvár.",Nagyvárad; Kolozsvár; Marosvásárhely; Sepsiszentgyörgy; Temesvár,,,,MAP_CITIES
-geo-ov-079,ŐV,Földrajz,"Erdély négy fontos néprajzi csoportja a torockóiak, a csángók, a ____ és a ____.",Székelyek; kalotaszegiek,—,—,—,FRQ
-geo-ov-080,ŐV,Földrajz,A tananyagban szereplő becslés szerint körülbelül hány magyar él Erdélyben?,"1,2 millió","0,5 millió","0,8 millió","1,8 millió",MC
-geo-ov-081,ŐV,Földrajz,Melyik szomszédos országban fekszik ma a Vajdaság?,Szerbiában,Horvátországban,Romániában,Magyarországon,MC
-geo-ov-082,ŐV,Földrajz,"Három nagy folyó (Duna, Tisza, Száva) három földrajzi egységre osztja a Vajdaságot. Ezek a Szerémség, a Bánát és a Bácska. Jelöld be őket.",Szerémség; Bánát; Bácska,—,—,—,MAP_REGIONS
-geo-ov-083,ŐV,Földrajz,A Vajdaság igen fontos mezőgazdasági terület. Sorolj fel termékei közül négyet!,Kukorica; búza; napraforgó; cukorrépa; zöldségfélék; borszőlő; gyümölcs; szarvasmarha; sertés,—,—,—,FRQ
-geo-ov-084,ŐV,Földrajz,"A 6. sz. térképen jelöld be a Vajdaság következő két fontos városát: Szabadka, Újvidék.",Szabadka; Újvidék,—,—,—,MAP_CITIES
-lit-ov-001,ŐV,Irodalom,"Illyés Gyula Látogatók című versében hogyan érzi magát a költő az első versszakban? És az utolsóban? Mi történt egymás után, hogy a végén így érezzen?","Az első versszakban kedvetlennek érzi magát, az utolsóban pedig tele életkedvvel. A természet szépsége rávezette arra, hogy „élni jó és kell s lehet”.",,,,FRQ
-lit-ov-002,ŐV,Irodalom,"Öt érzékszervünk van: a látás, a hallás, a szaglás, a tapintás és az ízlés. Sorold fel Illyés Gyula Látogatók című versének érzékszervi képeit, és írd melléjük, melyik érzékszervre hatnak!","A halszag és a gombaszag: szaglás; a jegenye dadogása és a szomszéd tehene bőgése: hallás; a friss trágyát kapott szántóföld és a venyige füstje: szaglásként értelmezhető; a rét fűszálai és az ég felhői: látás. A füst és néhány természeti kép több érzékszervet is felidézhet, ezért indokolt alternatív értelmezések is elfogadhatók.",,,,FRQ
-lit-ov-003,ŐV,Irodalom,"Dunántúli pásztorok leszármazottja. Több évig élt Párizsban. Magyarország társadalmi problémái aggasztották, ezért részt vett a politikában is. A Nyugat egyik legfontosabb társszerkesztője volt Babits Mihállyal. Háromszor kapott Kossuth-díjat. Ki az?",Illyés Gyula (1902–1983),Weöres Sándor (1913–1989),Reményik Sándor (1890–1941),Áprily Lajos (1887–1967),MC
-lit-ov-004,ŐV,Irodalom,"Írd le részletesen, hogy mi történik Weöres Sándor Száncsengő című versében!","Az első versszakban távolról közeledik egy szán. A másodikban a lovak elmennek mellettünk, a harmadikban eltávolodik a szán. Amikor közeledik és amikor távolodik a szán, a szavak puhák: tél öblén, halkan, ring, csing-ling-ling. Amikor a lovak elmennek mellettünk, a szavak kemények: földobban, kop-kop-kop, patkó, hangot lop.",,,,FRQ
-lit-ov-005,ŐV,Irodalom,"Jómódú családból származott – édesapja földbirtokos és huszártiszt volt. A háborút követő kommunista években csak gyerekverseit publikálhatta, de már 1970-ben megkapta a Kossuth-díjat. Mesterien használja verseiben a magyar nyelv zenei hangzását. Ki az?",Weöres Sándor (1913–1989),Illyés Gyula (1902–1983),Áprily Lajos (1887–1967),Mécs László (1895–1978),MC
-lit-ov-006,ŐV,Irodalom,"Ady Endre Karácsony című versében milyen lenne a világ, ha az emberek úgy viselkednének, mint falujának lakói?","Békés, boldog. Az emberek szeretnék egymást.",Szomorú és magányos,Versengő és igazságtalan,Zajos és nyugtalan,MC
-lit-ov-007,ŐV,Irodalom,"Mécs László A pisztrángok példája című versében milyen értelemben mondja a költő azt, hogy „sohasem úsznak ők az árral”?",Nem hagyják sodorni magukat a tömeggel.,Mert a vízár elteríti őket.,Szeretnének megpihenni a parti nefelejcsen.,A folyó sodrása miatt nem tudnak úszni.,MC
-lit-ov-008,ŐV,Irodalom,"Szegény munkáscsaládból származott, nehéz élete volt. Egyetemi tanulmányait Szegeden kezdte, majd Bécsben és Párizsban is hallgatott előadásokat. Diplomát nem szerzett. 1905–1937 között élt. Ki az?",József Attila (1905–1937),Radnóti Miklós (1909–1944),Juhász Gyula (1883–1937),Ady Endre (1877–1919),MC
-lit-ov-009,ŐV,Irodalom,"József Attila Altató című versében mit mond az édesanya: mi szépeket fog a kisfiú álmodni, ha elalszik?","Az édesanya azt mondja, hogy a kisfiú álmában tűzoltó lesz és katona, és vadakat terelő juhász.",,,,FRQ
-lit-ov-010,ŐV,Irodalom,"József Attila Altató című versében József Attila megszemélyesíti még az élettelen tárgyakat is. Sorolj fel négy ilyet, és írd melléjük, hogy a tárgy mit csinál!",A villamos cseng egy picit; a széken levő kabát szakadása szunnyadozik; a labda meg a síp szundít; a jó cukor aluszik.,,,,FRQ
-lit-ov-011,ŐV,Irodalom,"József Attila Betlehemi királyok című versének egyik versszakában a király szavai jelzik, hogy hosszú, nehéz útjuk volt. Melyik versszakban, melyik király és milyen szavakból látjuk ezt?","A 3. versszakban Boldizsár azt mondja, hogy „főtt kolbászunk mind elfogyott, fényes csizmánk is megrogyott”. Ez arra utal, hogy az út hosszú és nehéz volt.",,,,FRQ
-lit-ov-012,ŐV,Irodalom,József Attila Betlehemi királyok című versében mikor és miért mennek el a királyok?,"A 4. versszakban, amikor Mária, a boldogságos kis mama, meg akarja szoptatni Jézuskáját, és elköszön a három királytól.",,,,FRQ
-lit-ov-013,ŐV,Irodalom,Áprily Lajos Március című versének milyen a hangulata?,örömteli,szomorú,fenyegető,a halálra gondoló,MC
-lit-ov-014,ŐV,Irodalom,"Reményik Sándor Az ige című verse szerint mi a legfontosabb ahhoz, hogy megőrizzük magyarságunkat?","A legfontosabb magyar nyelvünket megőrizni, és azt szépen használni.",,,,FRQ
-lit-ov-015,ŐV,Irodalom,"Reményik Sándor Az ige című versében arra figyelmeztet minket, hogy „ne szaggassátok szirmait a rózsának, mely hóban virul”. Mit jelképez (szimbolizál) a rózsafa? Mikor szaggatjuk szirmait?","A rózsafa a nyelvet jelképezi. Akkor szaggatjuk a szirmait, amikor beszédünket idegen szavakkal keverjük, nem igyekszünk szépen beszélni és fejleszteni nyelvismeretünket.",,,,FRQ
-lit-ov-016,ŐV,Irodalom,"Erdélyi költő. Kolozsvárott született, 1890–1941-ig élt. Sok verse foglalkozik az Erdélyben élő magyarság fennmaradásával. Ki az?",Reményik Sándor (1890–1941),Illyés Gyula (1902–1983),Áprily Lajos (1887–1967),Mécs László (1895–1978),MC
-lit-ov-017,ŐV,Irodalom,"Ady Endre Az Úr érkezése című versében milyen lelkiállapotban volt Ady, amikor megérezte Isten közelségét?","Nagyon elhagyottnak, egyedül érezte magát, az összeesés határán volt.",,,,FRQ
-lit-ov-018,ŐV,Irodalom,"Ady Endre Az Úr érkezése című versében mit gondol Ady: az, hogy megtalálta Istent, csak egy pillanatnyi boldogság, vagy tartós kapcsolata lesz Istennel? Miből látod ezt a szövegben?","Ady Endre azt gondolja, hogy tartós kapcsolata lesz Istennel. Ezt abból veszem észre, hogy azt mondja: „mindörökre látom”.",,,,FRQ
-lit-ov-019,ŐV,Irodalom,"Ady Endre Karácsony című versében hová vágyódik vissza, oda, ahol gyermekkorában a karácsony valóban szeretettel teli, meghitt hangulatát érezte?","A kis faluba, ahol született.","Budapestre, ahol tanult","Párizsba, ahol élt","Nagyváradra, ahol újságíró volt",MC
-lit-ov-020,ŐV,Irodalom,Petőfi Sándor A jó öreg kocsmáros című versének végén miért fakad sírva a költő?,"A költő megsajnálja az idős kocsmárost, akinek korábbi jólétét az emberek csalásai és a Duna áradása tönkretették. A kocsmáros már a sír szélén áll. A vers végén kiderül, hogy a kocsmáros Petőfi saját édesapja, ezért borul a nyakába sírva.",,,,FRQ
-lit-ov-021,ŐV,Irodalom,Petőfi Sándor Arany Lacinak című versét hol írta a költő?,"Nagyszalontán írta, Arany János házában, amikor meglátogatta Arany Jánosékat 1847 júniusában.",,,,FRQ
-lit-ov-022,ŐV,Irodalom,"Petőfi Sándor Arany Lacinak című versének mi a meglepő, csattanó vége?","Az, hogy az ürgét ott tartja a karjaiban, és hogy a „pajkos ürge” nem is ürge, hanem valójában Arany Laci.",,,,FRQ
-lit-ov-023,ŐV,Irodalom,"1848. március 15-ének fontos szereplője, Arany János barátja. Ki az?",Petőfi Sándor (1823–1849),Kossuth Lajos (1802–1894),Vörösmarty Mihály (1800–1855),Táncsics Mihály (1799–1884),MC
-lit-ov-024,ŐV,Irodalom,Pályázatot nyert a Toldi című elbeszélő költeményével. Ki az?,Arany János (1817–1882),Petőfi Sándor (1823–1849),Vörösmarty Mihály (1800–1855),Jókai Mór (1825–1904),MC
-lit-ov-025,ŐV,Irodalom,Hová és kinek írja levelét Szilágyi Erzsébet a Mátyás anyja című versben?,"Prágába, fiának, Hunyadi Mátyásnak.",,,,FRQ
-lit-ov-026,ŐV,Irodalom,A következő költők közül kik születtek Erdélyben?,Reményik Sándor; Áprily Lajos,Illyés Gyula; Vörösmarty Mihály,József Attila; Petőfi Sándor Kiskőrösön,Juhász Gyula; Weöres Sándor,SA
-lit-ov-027,ŐV,Irodalom,Áprily Lajos Március című versében mit csinál a diák?,"A nap melege kicsalja a fürge diákot a hegyre. Feláll a csúcson, nevet és örömében felkiált a fénybe.",,,,FRQ
-lit-ov-028,ŐV,Irodalom,Arany János melyik versét tanultuk?,Mátyás anyja,Az ige,Karácsony,Altató,MC
-lit-ov-029,ŐV,Irodalom,Reményik Sándor melyik versét tanultuk?,Az ige,Március,Látogatók,Száncsengő,MC
-lit-ov-030,ŐV,Irodalom,Ady Endre melyik versét tanultuk?,Az Úr érkezése,Karácsony,A pisztrángok példája,Füstbe ment terv,MC
-lit-ov-031,ŐV,Irodalom,József Attila melyik versét tanultuk?,Altató,Száncsengő,Március,Betlehemi királyok,MC
-lit-ov-032,ŐV,Irodalom,"Petőfi Sándor Füstbe ment terv című versében mi történt, amikor a költő megérkezett édesanyjához?","A viszontlátás örömében elfelejtette a sok szép szót, amit mondani akart. Ezért nagy szeretettel átölelte édesanyját, és ezzel fejezi ki örömét.",,,,FRQ
-lit-ov-033,ŐV,Irodalom,Petőfi Sándor Falu végén kurta kocsma című versében hogyan viselkedtek a legények az első látogató kérésére? Miért?,"Dacosan és pimaszul visszautasítják, mert még mulatni akartak, és a látogatót elküldik a pokolba!",,,,FRQ
-lit-ov-034,ŐV,Irodalom,Petőfi Sándor Falu végén kurta kocsma című versében hogyan viselkedtek a legények a második látogató kérésére? Miért?,"Eleget tesznek, mert a látogató szépen kéri, hogy mulassanak csendesebben, mert az édesanyja beteg.",,,,FRQ
-lit-ov-035,ŐV,Irodalom,Petőfi Sándor A jó öreg kocsmáros című versében ki a kocsmáros?,Petőfi Sándor édesapja,Arany János édesapja,József Attila fia,Vörösmarty Mihály fia,MC
-lit-ov-036,ŐV,Irodalom,Petőfi Sándor A jó öreg kocsmáros című versében milyen volt a jó öreg kocsmáros élete?,"A jó öreg kocsmáros élete nagyon nehéz volt. Bízott az emberekben, és becsapták. A Duna áradása tönkretette a házát. Így aztán elszegényült.",,,,FRQ
-lit-ov-037,ŐV,Irodalom,Weöres Sándor (1913–1989) melyik versét tanultuk?,Száncsengő,Látogatók,Március,A pisztrángok példája,MC
-lit-ov-038,ŐV,Irodalom,Ady Endre (1877–1919) melyik versét tanultuk?,Karácsony,Az Úr érkezése,Mátyás anyja,Füstbe ment terv,MC
-lit-ov-039,ŐV,Irodalom,Illyés Gyula (1902–1983) melyik versét tanultuk?,Látogatók,Száncsengő,Március,Az ige,MC
-lit-ov-040,ŐV,Irodalom,Áprily Lajos (1887–1967) melyik versét tanultuk?,Március,Karácsony,Látogatók,Az Úr érkezése,MC
-lit-ov-041,ŐV,Irodalom,Arany János Mátyás anyja című versében miért szerepel holló a versben?,"Mert a Hunyadi-család címerén is holló van. Így csodás hírnökként viszi Szilágyi Erzsébet levelét fogságban lévő fiának, Mátyásnak.",,,,FRQ
-lit-ov-042,ŐV,Irodalom,Mécs László (1895–1978) melyik versét tanultuk?,A pisztrángok példája,Száncsengő,Karácsony,Az ige,MC
+geo-ov-008,ŐV,Földrajz,Jelöld be a térképen: Morva!,Morva,,,,MAP_WATER
+geo-ov-009,ŐV,Földrajz,Jelöld be a térképen: Bodrog!,Bodrog,,,,MAP_WATER
+geo-ov-010,ŐV,Földrajz,Jelöld be a térképen: Garam!,Garam,,,,MAP_WATER
+geo-ov-011,ŐV,Földrajz,Jelöld be a térképen: Vág!,Vág,,,,MAP_WATER
+geo-ov-012,ŐV,Földrajz,Jelöld be a térképen: Kis-Duna!,Kis-Duna,,,,MAP_WATER
+geo-ov-013,ŐV,Földrajz,Jelöld be a térképen: Duna!,Duna,,,,MAP_WATER
+geo-ov-014,ŐV,Földrajz,Jelöld be a térképen: Hernád!,Hernád,,,,MAP_WATER
+geo-ov-015,ŐV,Földrajz,Jelöld be a térképen: Ipoly!,Ipoly,,,,MAP_WATER
+geo-ov-016,ŐV,Földrajz,Jelöld be a térképen: Sajó!,Sajó,,,,MAP_WATER
+geo-ov-017,ŐV,Földrajz,Jelöld be a térképen: Mosoni-Duna!,Mosoni-Duna,,,,MAP_WATER
+geo-ov-018,ŐV,Földrajz,Jelöld be a térképen: Tisza!,Tisza,,,,MAP_WATER
+geo-ov-019,ŐV,Földrajz,Jelöld be a térképen: Lajta!,Lajta,,,,MAP_WATER
+geo-ov-020,ŐV,Földrajz,Jelöld be a térképen: Fertő-tó!,Fertő-tó,,,,MAP_WATER
+geo-ov-021,ŐV,Földrajz,Jelöld be a térképen: Szamos!,Szamos,,,,MAP_WATER
+geo-ov-022,ŐV,Földrajz,Jelöld be a térképen: Tisza-tó!,Tisza-tó,,,,MAP_WATER
+geo-ov-023,ŐV,Földrajz,Jelöld be a térképen: Rábca!,Rábca,,,,MAP_WATER
+geo-ov-024,ŐV,Földrajz,Jelöld be a térképen: Zagyva!,Zagyva,,,,MAP_WATER
+geo-ov-025,ŐV,Földrajz,Jelöld be a térképen: Rába!,Rába,,,,MAP_WATER
+geo-ov-026,ŐV,Földrajz,Jelöld be a térképen: Marcal!,Marcal,,,,MAP_WATER
+geo-ov-027,ŐV,Földrajz,Jelöld be a térképen: Tarna!,Tarna,,,,MAP_WATER
+geo-ov-028,ŐV,Földrajz,Jelöld be a térképen: Velencei-tó!,Velencei-tó,,,,MAP_WATER
+geo-ov-029,ŐV,Földrajz,Jelöld be a térképen: Berettyó!,Berettyó,,,,MAP_WATER
+geo-ov-030,ŐV,Földrajz,Jelöld be a térképen: Nagy-Szamos!,Nagy-Szamos,,,,MAP_WATER
+geo-ov-031,ŐV,Földrajz,Jelöld be a térképen: Zala!,Zala,,,,MAP_WATER
+geo-ov-032,ŐV,Földrajz,Jelöld be a térképen: Balaton!,Balaton,,,,MAP_WATER
+geo-ov-033,ŐV,Földrajz,Jelöld be a térképen: Sió!,Sió,,,,MAP_WATER
+geo-ov-034,ŐV,Földrajz,Jelöld be a térképen: Körös!,Körös,,,,MAP_WATER
+geo-ov-035,ŐV,Földrajz,Jelöld be a térképen: Sebes-Körös!,Sebes-Körös,,,,MAP_WATER
+geo-ov-036,ŐV,Földrajz,Jelöld be a térképen: Kis-Szamos!,Kis-Szamos,,,,MAP_WATER
+geo-ov-037,ŐV,Földrajz,Jelöld be a térképen: Fekete-Körös!,Fekete-Körös,,,,MAP_WATER
+geo-ov-038,ŐV,Földrajz,Jelöld be a térképen: Koppány!,Koppány,,,,MAP_WATER
+geo-ov-039,ŐV,Földrajz,Jelöld be a térképen: Mura!,Mura,,,,MAP_WATER
+geo-ov-040,ŐV,Földrajz,Jelöld be a térképen: Dráva!,Dráva,,,,MAP_WATER
+geo-ov-041,ŐV,Földrajz,Jelöld be a térképen: Kapos!,Kapos,,,,MAP_WATER
+geo-ov-042,ŐV,Földrajz,Jelöld be a térképen: Maros!,Maros,,,,MAP_WATER
+geo-ov-043,ŐV,Földrajz,Jelöld be a térképen: Fehér-Körös!,Fehér-Körös,,,,MAP_WATER
+geo-ov-044,ŐV,Földrajz,Jelöld be a térképen: Temes!,Temes,,,,MAP_WATER
+geo-ov-045,ŐV,Földrajz,Jelöld be a térképen: Száva!,Száva,,,,MAP_WATER
+geo-ov-046,ŐV,Földrajz,Jelöld be a térképen: Olt!,Olt,,,,MAP_WATER
+geo-ov-047,ŐV,Földrajz,Jelöld be a térképen: Bakony!,Bakony,,,,MAP_MOUNTAIN_RANGES
+geo-ov-048,ŐV,Földrajz,Jelöld be a térképen: Bükk!,Bükk,,,,MAP_MOUNTAIN_RANGES
+geo-ov-049,ŐV,Földrajz,Jelöld be a térképen: Pilis!,Pilis,,,,MAP_MOUNTAIN_RANGES
+geo-ov-050,ŐV,Földrajz,Jelöld be a térképen: Vértes!,Vértes,,,,MAP_MOUNTAIN_RANGES
+geo-ov-051,ŐV,Földrajz,Jelöld be a térképen: Mátra!,Mátra,,,,MAP_MOUNTAIN_RANGES
+geo-ov-052,ŐV,Földrajz,Jelöld be a térképen: Mecsek!,Mecsek,,,,MAP_MOUNTAIN_RANGES
+geo-ov-053,ŐV,Földrajz,Jelöld be a térképen: Ukrajna!,Ukrajna,,,,MAP_COUNTRIES
+geo-ov-054,ŐV,Földrajz,Jelöld be a térképen: Románia!,Románia,,,,MAP_COUNTRIES
+geo-ov-055,ŐV,Földrajz,Jelöld be a térképen: Szerbia!,Szerbia,,,,MAP_COUNTRIES
+geo-ov-056,ŐV,Földrajz,Jelöld be a térképen: Horvátország!,Horvátország,,,,MAP_COUNTRIES
+geo-ov-057,ŐV,Földrajz,Jelöld be a térképen: Szlovénia!,Szlovénia,,,,MAP_COUNTRIES
+geo-ov-058,ŐV,Földrajz,Jelöld be a térképen: Ausztria!,Ausztria,,,,MAP_COUNTRIES
+geo-ov-059,ŐV,Földrajz,Jelöld be a térképen: Szlovákia!,Szlovákia,,,,MAP_COUNTRIES
+geo-ov-060,ŐV,Földrajz,Jelöld be a térképen: Csehország!,Csehország,,,,MAP_COUNTRIES
+geo-ov-061,ŐV,Földrajz,Jelöld be a térképen: Lengyelország!,Lengyelország,,,,MAP_COUNTRIES
+geo-ov-062,ŐV,Földrajz,Jelöld be a térképen: Bosznia-Hercegovina!,Bosznia-Hercegovina,,,,MAP_COUNTRIES
+geo-ov-063,ŐV,Földrajz,A tananyagban szereplő kerekített becslés szerint körülbelül hány lakosa van Magyarországnak?,10 millió,"8,5 millió","9,2 millió","11,3 millió",MC
+geo-ov-064,ŐV,Földrajz,"A tananyagban szereplő becslés szerint körülbelül hány magyar él a Kárpát-medencében, Magyarország mai határain kívül?","2,1 millió","1,2 millió","3,5 millió",4 millió,MC
+geo-ov-065,ŐV,Földrajz,"A tananyagban szereplő becslés szerint körülbelül hány magyar él a Kárpát-medencén kívül, a világ más részein?","2,5 millió","1,5 millió",3 millió,"4,5 millió",MC
+geo-ov-066,ŐV,Földrajz,A tananyagban szereplő becslés szerint mennyi a világon élő magyarok összlétszáma?,"14,5 millió","12,5 millió","13,2 millió",16 millió,MC
+geo-ov-067,ŐV,Földrajz,Jelöld be a térképen: Északi-középhegység!,Északi-középhegység,,,,MAP_LANDSCAPES
+geo-ov-068,ŐV,Földrajz,Jelöld be a térképen: Dunántúli-középhegység!,Dunántúli-középhegység,,,,MAP_LANDSCAPES
+geo-ov-069,ŐV,Földrajz,Jelöld be a térképen: Alpokalja!,Alpokalja,,,,MAP_LANDSCAPES
+geo-ov-070,ŐV,Földrajz,Jelöld be a térképen: Mecsek-hegység!,Mecsek-hegység,,,,MAP_LANDSCAPES
+geo-ov-071,ŐV,Földrajz,Jelöld be a térképen: Kisalföld!,Kisalföld,,,,MAP_LANDSCAPES
+geo-ov-072,ŐV,Földrajz,Jelöld be a térképen: Dunántúli-dombság!,Dunántúli-dombság,,,,MAP_LANDSCAPES
+geo-ov-073,ŐV,Földrajz,Jelöld be a térképen: Mezőföld!,Mezőföld,,,,MAP_LANDSCAPES
+geo-ov-074,ŐV,Földrajz,Jelöld be a térképen: Tiszántúl!,Tiszántúl,,,,MAP_LANDSCAPES
+geo-ov-075,ŐV,Földrajz,Jelöld be a térképen: Alföld!,Alföld,,,,MAP_LANDSCAPES
+geo-ov-076,ŐV,Földrajz,Jelöld be a térképen: Duna-Tisza köze!,Duna-Tisza köze,,,,MAP_LANDSCAPES
+geo-ov-077,ŐV,Földrajz,Jelöld be a térképen: Sárospatak!,Sárospatak,,,,MAP_CITIES
+geo-ov-078,ŐV,Földrajz,Jelöld be a térképen: Tokaj!,Tokaj,,,,MAP_CITIES
+geo-ov-079,ŐV,Földrajz,Jelöld be a térképen: Nyíregyháza!,Nyíregyháza,,,,MAP_CITIES
+geo-ov-080,ŐV,Földrajz,Jelöld be a térképen: Debrecen!,Debrecen,,,,MAP_CITIES
+geo-ov-081,ŐV,Földrajz,Jelöld be a térképen: Miskolc!,Miskolc,,,,MAP_CITIES
+geo-ov-082,ŐV,Földrajz,Jelöld be a térképen: Ózd!,Ózd,,,,MAP_CITIES
+geo-ov-083,ŐV,Földrajz,Jelöld be a térképen: Eger!,Eger,,,,MAP_CITIES
+geo-ov-084,ŐV,Földrajz,Jelöld be a térképen: Salgótarján!,Salgótarján,,,,MAP_CITIES
+geo-ov-085,ŐV,Földrajz,Jelöld be a térképen: Esztergom!,Esztergom,,,,MAP_CITIES
+geo-ov-086,ŐV,Földrajz,Jelöld be a térképen: Hódmezővásárhely!,Hódmezővásárhely,,,,MAP_CITIES
+geo-ov-087,ŐV,Földrajz,Jelöld be a térképen: Makó!,Makó,,,,MAP_CITIES
+geo-ov-088,ŐV,Földrajz,Jelöld be a térképen: Szeged!,Szeged,,,,MAP_CITIES
+geo-ov-089,ŐV,Földrajz,Jelöld be a térképen: Kalocsa!,Kalocsa,,,,MAP_CITIES
+geo-ov-090,ŐV,Földrajz,Jelöld be a térképen: Székesfehérvár!,Székesfehérvár,,,,MAP_CITIES
+geo-ov-091,ŐV,Földrajz,Jelöld be a térképen: Tatabánya!,Tatabánya,,,,MAP_CITIES
+geo-ov-092,ŐV,Földrajz,Jelöld be a térképen: Pannonhalma!,Pannonhalma,,,,MAP_CITIES
+geo-ov-093,ŐV,Földrajz,Jelöld be a térképen: Győr!,Győr,,,,MAP_CITIES
+geo-ov-094,ŐV,Földrajz,Jelöld be a térképen: Pápa!,Pápa,,,,MAP_CITIES
+geo-ov-095,ŐV,Földrajz,Jelöld be a térképen: Sopron!,Sopron,,,,MAP_CITIES
+geo-ov-096,ŐV,Földrajz,Jelöld be a térképen: Kőszeg!,Kőszeg,,,,MAP_CITIES
+geo-ov-097,ŐV,Földrajz,Jelöld be a térképen: Szombathely!,Szombathely,,,,MAP_CITIES
+geo-ov-098,ŐV,Földrajz,Jelöld be a térképen: Veszprém!,Veszprém,,,,MAP_CITIES
+geo-ov-099,ŐV,Földrajz,Jelöld be a térképen: Szentgotthárd!,Szentgotthárd,,,,MAP_CITIES
+geo-ov-100,ŐV,Földrajz,Jelöld be a térképen: Zalaegerszeg!,Zalaegerszeg,,,,MAP_CITIES
+geo-ov-101,ŐV,Földrajz,Jelöld be a térképen: Nagykanizsa!,Nagykanizsa,,,,MAP_CITIES
+geo-ov-102,ŐV,Földrajz,Jelöld be a térképen: Kaposvár!,Kaposvár,,,,MAP_CITIES
+geo-ov-103,ŐV,Földrajz,Jelöld be a térképen: Szekszárd!,Szekszárd,,,,MAP_CITIES
+geo-ov-104,ŐV,Földrajz,Jelöld be a térképen: Pécs!,Pécs,,,,MAP_CITIES
+geo-ov-105,ŐV,Földrajz,Jelöld be a térképen: Budapest!,Budapest,,,,MAP_CITIES
+geo-ov-106,ŐV,Földrajz,Az Alföld ______ terület.,"Lapos, sík",Hegyvidéki,Dombos,Fennsíki,MC
+geo-ov-107,ŐV,Földrajz,A Tisza 19. századi szabályozása milyen munkákat foglalt magában? Jelöld meg az összes helyes választ!,A kanyargós Tiszán a folyókanyarulatok egy részét átvágták és a medret kiegyenesítették; A Tisza menti mocsaras területek egy részét lecsapolták.,"A Tiszán közlekedő hajók típusát szabályozták; Meghatározták, milyen halakat szabad halászni.",Nagy víztározókat építettek a folyón; Vízerőműveket építettek a Tiszán.,A Tisza teljes hosszát csatornává alakították; Megszüntették a folyó természetes vízjárását.,SA
+geo-ov-108,ŐV,Földrajz,Az Alföld ma termékeny mezőgazdasági terület. Nevezd meg négy fontos termékét!,"Gabonafélék (búza, kukorica); homoki szőlő; gyümölcs; fűszerpaprika; napraforgó",—,—,—,FRQ
+geo-ov-109,ŐV,Földrajz,Milyen iparágak jellemzőek az Alföldön? Nevezz meg legalább hármat!,Élelmiszeripar; könnyűipar; gyógyszergyártás; vegyipar,,,,FRQ
+geo-ov-110,ŐV,Földrajz,"Egy külföldi barátod Debrecenbe látogat. Nevezz meg legalább három híres debreceni nevezetességet vagy fontos intézményt, amelyet megmutatnál neki!",Református Nagytemplom; Debreceni Egyetem; Debreceni Református Kollégium,,,,FRQ
+geo-ov-111,ŐV,Földrajz,"Egyeteme és tudományos kutatóintézete van. A szép dóm (templom) előtt híres szabadtéri színházi előadásokat tartanak. Környékén kőolajat termelnek. Híres mezőgazdasági feldolgozóipara van (szalámi, paprika stb.). Hogy hívják ezt az alföldi várost?",Szeged,Debrecen,Kecskemét,Szolnok,MC
+geo-ov-112,ŐV,Földrajz,Hogy hívják Magyarország legmagasabb hegycsúcsát?,Kékes-tető,Galya-tető,Dobogókő,Zengő,MC
+geo-ov-113,ŐV,Földrajz,A tatárjárás után melyik király és felesége építtette a visegrádi Fellegvárat?,IV. Béla és Laszkarisz Mária királyné,I. Károly és Piast Erzsébet,Mátyás király és Beatrix királyné,Luxemburgi Zsigmond és Cillei Borbála,MC
+geo-ov-114,ŐV,Földrajz,A világhírű Aggteleki-cseppkőbarlang átnyúlik Magyarországról egészen a szomszédos ______-ba/-be.,Szlovákiába,Romániában,Ausztriában,Lengyelországban,MC
+geo-ov-115,ŐV,Földrajz,Miről híres a Tokaji-hegy és a Tokaj-Hegyalja?,Szőlőtermeléséről,Gyógyfürdőiről,Sólelőhelyeiről,Szénbányászatáról,MC
+geo-ov-116,ŐV,Földrajz,Az Északi-középhegység vidékén élnek a (kalotaszegiek) (matyók) (palócok) (székelyek) (göcsejiek). Húzd alá a helyes szót!,Palócok,Matyók,Székelyek,Kalotaszegiek,MC
+geo-ov-117,ŐV,Földrajz,"Az Északi-középhegység legfontosabb ipari központja, egyetemi város. Hogy hívják?",Miskolc,Eger,Salgótarján,Nyíregyháza,MC
+geo-ov-118,ŐV,Földrajz,"Itt van annak a várnak a romja, amelyet Dobó István és vitézei sikeresen megvédtek a törökök ellen. Hogy hívják ezt a várost?",Eger,Szigetvár,Kőszeg,Gyula,MC
+geo-ov-119,ŐV,Földrajz,Miről híres Sárospatak?,A Rákóczi-várról és a Református Kollégiumról,Az Egri várról és a Líceumról,A Pannonhalmi Főapátságról,A Zsolnay porcelángyárról,MC
+geo-ov-120,ŐV,Földrajz,Jelöld meg a helyes választ! A Dunántúl...,"Változatos: főleg dombvidék, de van benne középhegység és alföldi terület is",Teljesen sík alföldi terület.,Kizárólag magas hegyekből áll.,Csak homokos síkságokból áll.,MC
+geo-ov-121,ŐV,Földrajz,"A Kisalföldön a Duna több ágra szakad, és két nagy szigetet alkot. Hogy hívják ezt a két szigetet?",Csallóköz; Szigetköz,Margit-sziget; Csepel-sziget,Mohácsi-sziget; Szentendrei-sziget,Tihany; a Kopasz-sziget,MC
+geo-ov-122,ŐV,Földrajz,"A Kisalföldön van a Fertő-tó. Egyik része Magyarországon, a másik része __________ van.",Ausztriában,Szlovákiában,Szlovéniában,Horvátországban,MC
+geo-ov-123,ŐV,Földrajz,"A „Vizek városa” a Kisalföldön, a Mosoni-Duna mellett, a Rába és a Rábca torkolatának közelében fekszik. Melyik város ez?",Győr,Komárom,Mosonmagyaróvár,Esztergom,MC
+geo-ov-124,ŐV,Földrajz,"Feleúton Budapest és Bécs között van Magyarország egyik fontos ipari, kereskedelmi és közlekedési központja. Hogy hívják ezt a várost?",Győr,Sopron,Szombathely,Tatabánya,MC
+geo-ov-125,ŐV,Földrajz,A Kisalföld termékeny talajú és fejlett mezőgazdaságú terület. Sorold fel legalább négy fontos termékét!,Búza; árpa; kukorica; cukorrépa; szarvasmarha-tenyésztés; halászat,—,—,—,FRQ
+geo-ov-126,ŐV,Földrajz,"Géza fejedelem által alapított, 1100 éves apátság és iskola a Kisalföldön. Mi a neve?",Pannonhalma,A Tihanyi Apátság,A Bakonybéli Apátság,A Zirci Apátság,MC
+geo-ov-127,ŐV,Földrajz,"Az Alpokalján két éghajlati hatás befolyásolja a növényzetet: az Alpok közelsége és a mediterrán (földközi-tengeri) behatás. Ennek következtében több olyan növény van az Alpokalján, amely máshol Magyarországon kevésbé nő. Sorolj fel ezek közül legalább kettőt!",Ciklámen; havasi gyopár; lucfenyő; szelídgesztenye,—,—,—,FRQ
+geo-ov-128,ŐV,Földrajz,"Az Alpokalján fontos a szarvasmarha-tenyésztés és a tej-, hús- és bőripar. Miért van ez?","Mivel a sok esőtől dús legelők vannak, fejlett a szarvasmarhatartás",—,—,—,FRQ
+geo-ov-129,ŐV,Földrajz,"Ebben az alpokaljai városban ásatások által római kori romokat, maradványokat találtak. A város római neve Savaria volt. Ma hogy hívják?",Szombathely,Sopron,Kőszeg,Zalaegerszeg,MC
+geo-ov-130,ŐV,Földrajz,"Ez a város Trianon után eldöntötte, hogy Magyarországhoz akar tartozni. Ezért úgy ismerjük, hogy a „leghűségesebb város”:",Sopron,Szombathely,Kőszeg,Szentgotthárd,MC
+geo-ov-131,ŐV,Földrajz,Az Alpokalján fejlett faipar van. Miért van ez?,A lombos erdőségek miatt,—,—,—,FRQ
+geo-ov-132,ŐV,Földrajz,"1000 éves település vidéke, Szent István korabeli határőrök leszármazottai lakják. Hogy hívják ezt a vidéket?",Őrség,Göcsej,Sárköz,Hegyalja,MC
+geo-ov-133,ŐV,Földrajz,"Melyik városban található a mai Soproni Egyetem, amely 2017 előtt Nyugat-magyarországi Egyetem néven működött?",Sopron,Szombathely,Kőszeg,Győr,MC
+geo-ov-134,ŐV,Földrajz,A római korban Pannónia provincia a mai Magyarország melyik nagy tájegységének jelentős részét foglalta magában?,A Dunántúl nagy részét,Az Alföld nagy részét,Az Északi-középhegység nagy részét,A Tiszántúl nagy részét,MC
+geo-ov-135,ŐV,Földrajz,Melyik folyó alkotja a Dunántúl déli határát?,Dráva,Rába,Mura,Zala,MC
+geo-ov-136,ŐV,Földrajz,Legmagasabb csúcsa a Zengő. Mi ennek a hegységnek a neve?,Mecsek,Bakony,Vértes,Bükk,MC
+geo-ov-137,ŐV,Földrajz,Világhírű porcelángyár van Pécs városában. Hogy hívják?,Zsolnay porcelángyár,Herendi porcelángyár,Hollóházi porcelángyár,Aquincumi kerámiaműhely,MC
+geo-ov-138,ŐV,Földrajz,1367-ben itt alapította Nagy Lajos király Magyarország első egyetemét:,Pécs,Esztergom,Veszprém,Székesfehérvár,MC
+geo-ov-139,ŐV,Földrajz,"A Dráva mentén régen sokszor kiáradt a folyó, és mocsaras volt a vidék. Ezért a nép felhúzódott a magasabban fekvő területekre. Hogy hívják ezt az ősi vidéket?",Ormánság falvai,Őrség falvai,Sárköz falvai,Göcsej falvai,MC
+geo-ov-140,ŐV,Földrajz,"Bár Mezőföld a Dunától nyugatra, a Sió és a Duna között fekszik, földrajzilag az Alföld Dunántúlra átnyúló részének tekintjük. Melyik nagytájhoz soroljuk?",Alföldnek,Dunántúlnak,Kisalföldnek,Északi-középhegységnek,MC
+geo-ov-141,ŐV,Földrajz,Miről híres Herend?,Porcelángyáráról,Üveggyártásáról,Cipőgyártásáról,Textilgyártásáról,MC
+geo-ov-142,ŐV,Földrajz,"Melyik dunántúli város volt az Árpád-korban fontos királyi székhely, és ma elektronikai és szoftveriparáról is ismert?",Székesfehérvár,Esztergom,Veszprém,Sopron,MC
+geo-ov-143,ŐV,Földrajz,Magyarország római katolikus központja:,Esztergom,Eger,Székesfehérvár,Veszprém,MC
+geo-ov-144,ŐV,Földrajz,"„A királynék városa”, egyetemi, kulturális és gazdasági központ:",Veszprém,Székesfehérvár,Sopron,Győr,MC
+geo-ov-145,ŐV,Földrajz,Jelöld meg a Tihanyra igaz két állítást!,Tihany a Balatonba benyúló félsziget; Tihany környéke a szőlőtermesztésről és a helyi borról is ismert.,Bővizű vízesés található Tihanyban; Tihany a Tisza egyik szigete.,Tihany a Mátra egyik hegycsúcsa; Tihany a Duna partján fekszik.,Tihany a Velencei-tó egyik szigete; Tihany Magyarország legmagasabb hegycsúcsa.,SA
+geo-ov-146,ŐV,Földrajz,"A Balaton északi partján a vulkanikus talaj és a tóvíz különleges mikroklímát hozott létre, amely nagyon kedvez a ____ termesztésének.",Szőlő,Levendula,Búza,Alma,MC
+geo-ov-147,ŐV,Földrajz,Budapesten kilenc híd ível át a Dunán. Melyik épült először?,Lánchíd,Margit híd,Szabadság híd,Erzsébet híd,MC
+geo-ov-148,ŐV,Földrajz,Melyik város Magyarország üzleti és gazdasági központja?,Budapest,Debrecen,Győr,Szeged,MC
+geo-ov-149,ŐV,Földrajz,Melyik városban van a legtöbb egyetem?,Budapesten,Szeged,Debrecen,Pécs,MC
+geo-ov-150,ŐV,Földrajz,A budapesti nemzetközi repülőtérnek új neve van. Hogy hívják?,Liszt Ferenc,Bartók Béla,Kodály Zoltán,Erkel Ferenc,MC
+geo-ov-151,ŐV,Földrajz,London után hol épült az első európai földalatti vasút?,Budapest,Bécs,Prága,Berlin,MC
+geo-ov-152,ŐV,Földrajz,"Sorolj fel öt budapesti helyet, ahova külföldi barátodat elvinnéd!",Mátyás-templom; Margitsziget; Parlament; Szent István-bazilika; Városliget; Hősök tere,—,—,—,FRQ
+geo-ov-153,ŐV,Földrajz,Budapesten két nagyobb sziget van a Dunában. Hogy hívják őket?,Margit-sziget és Csepel-sziget,Szentendrei-sziget és Mohácsi-sziget,Hajógyári-sziget és Népsziget,Tihany és Margit-sziget,MC
+geo-ov-154,ŐV,Földrajz,A Kárpátok 1200 km (750 mérföld) hosszú hegyvonulatát négy részre osztjuk. Nevezd meg ezeket!,Északnyugati-Kárpátok; Északkeleti-Kárpátok; Keleti-Kárpátok; Déli-Kárpátok,—,—,—,FRQ
+geo-ov-155,ŐV,Földrajz,Jelöld be a térképen: Északnyugati-Kárpátok!,Északnyugati-Kárpátok,,,,MAP_MOUNTAIN_RANGES
+geo-ov-156,ŐV,Földrajz,Jelöld be a térképen: Északkeleti-Kárpátok!,Északkeleti-Kárpátok,,,,MAP_MOUNTAIN_RANGES
+geo-ov-157,ŐV,Földrajz,Jelöld be a térképen: Keleti-Kárpátok!,Keleti-Kárpátok,,,,MAP_MOUNTAIN_RANGES
+geo-ov-158,ŐV,Földrajz,Jelöld be a térképen: Déli-Kárpátok!,Déli-Kárpátok,,,,MAP_MOUNTAIN_RANGES
+geo-ov-159,ŐV,Földrajz,A hagyományos honfoglalási elbeszélés szerint melyik hágón keltek át a magyarok a Kárpátokon?,A Vereckei-hágónál,A Tatár-hágónál,A Duklai-hágónál,A Tihuța-hágónál,MC
+geo-ov-160,ŐV,Földrajz,Hogy hívják a Kárpátok legmagasabb hegyvonulatát?,A Magas-Tátrának,Az Alacsony-Tátrának,A Fátrának,A Bihar-hegységnek,MC
+geo-ov-161,ŐV,Földrajz,Melyik szomszédos országban fekszik ma a Felvidék?,Szlovákiában,Ukrajnában,Romániában,Ausztriában,MC
+geo-ov-162,ŐV,Földrajz,"1536–1783 között a Magyar Királyság fővárosa, 1563–1830 között pedig koronázóvárosa volt. Mi a város magyar neve, és ma melyik országban található?","Pozsony, Szlovákia","Kassa, Szlovákia","Kolozsvár, Románia","Eszék, Horvátország",MC
+geo-ov-163,ŐV,Földrajz,"A Felvidék keleti részén fekvő város, ahol Zrínyi Ilona és II. Rákóczi Ferenc vannak eltemetve. Hogy hívják a várost magyarul, és hol van?","Kassa, Szlovákia","Eperjes, Szlovákia","Munkács, Ukrajna","Ungvár, Ukrajna",MC
+geo-ov-164,ŐV,Földrajz,Jelöld be a térképen: Pozsony!,Pozsony,,,,MAP_OUTER_CITIES
+geo-ov-165,ŐV,Földrajz,Jelöld be a térképen: Kassa!,Kassa,,,,MAP_OUTER_CITIES
+geo-ov-166,ŐV,Földrajz,Jelöld be a térképen: Ungvár!,Ungvár,,,,MAP_OUTER_CITIES
+geo-ov-167,ŐV,Földrajz,Jelöld be a térképen: Munkács!,Munkács,,,,MAP_OUTER_CITIES
+geo-ov-168,ŐV,Földrajz,Jelöld be a térképen: Nagyvárad!,Nagyvárad,,,,MAP_OUTER_CITIES
+geo-ov-169,ŐV,Földrajz,Jelöld be a térképen: Marosvásárhely!,Marosvásárhely,,,,MAP_OUTER_CITIES
+geo-ov-170,ŐV,Földrajz,Jelöld be a térképen: Kolozsvár!,Kolozsvár,,,,MAP_OUTER_CITIES
+geo-ov-171,ŐV,Földrajz,Jelöld be a térképen: Sepsiszentgyörgy!,Sepsiszentgyörgy,,,,MAP_OUTER_CITIES
+geo-ov-172,ŐV,Földrajz,Jelöld be a térképen: Temesvár!,Temesvár,,,,MAP_OUTER_CITIES
+geo-ov-173,ŐV,Földrajz,Jelöld be a térképen: Szabadka!,Szabadka,,,,MAP_OUTER_CITIES
+geo-ov-174,ŐV,Földrajz,Jelöld be a térképen: Újvidék!,Újvidék,,,,MAP_OUTER_CITIES
+geo-ov-175,ŐV,Földrajz,Jelöld be a térképen: Beregszász!,Beregszász,,,,MAP_OUTER_CITIES
+geo-ov-176,ŐV,Földrajz,Melyik szomszédos országban fekszik ma Kárpátalja?,Ukrajnában,Romániában,Szlovákiában,Lengyelországban,MC
+geo-ov-177,ŐV,Földrajz,Melyik szomszédos országban fekszik ma Erdély?,Romániában,Szerbiában,Ukrajnában,Szlovákiában,MC
+geo-ov-178,ŐV,Földrajz,Jelöld be a térképen az Erdélyi-medencét!,Erdélyi-medence,,,,MAP_REGIONS
+geo-ov-179,ŐV,Földrajz,Jelöld be a térképen az Erdélyi-középhegységet!,Erdélyi-középhegység,,,,MAP_REGIONS
+geo-ov-180,ŐV,Földrajz,Jelöld be a térképen Partiumot!,Partium,,,,MAP_REGIONS
+geo-ov-181,ŐV,Földrajz,Jelöld be a térképen Székelyföldet!,Székelyföld,,,,MAP_REGIONS
+geo-ov-182,ŐV,Földrajz,"Erdély négy fontos néprajzi csoportja a torockóiak, a csángók, a ____ és a ____.",Székelyek; kalotaszegiek,—,—,—,FRQ
+geo-ov-183,ŐV,Földrajz,A tananyagban szereplő becslés szerint körülbelül hány magyar él Erdélyben?,"1,2 millió","0,5 millió","0,8 millió","1,8 millió",MC
+geo-ov-184,ŐV,Földrajz,Melyik szomszédos országban fekszik ma a Vajdaság?,Szerbiában,Horvátországban,Romániában,Magyarországon,MC
+geo-ov-185,ŐV,Földrajz,Jelöld be a térképen a Szerémséget!,Szerémség,,,,MAP_REGIONS
+geo-ov-186,ŐV,Földrajz,Jelöld be a térképen a Bánátot!,Bánát,,,,MAP_REGIONS
+geo-ov-187,ŐV,Földrajz,Jelöld be a térképen a Bácskát!,Bácska,,,,MAP_REGIONS
+geo-ov-188,ŐV,Földrajz,A Vajdaság igen fontos mezőgazdasági terület. Sorolj fel termékei közül négyet!,Kukorica; búza; napraforgó; cukorrépa; zöldségfélék; borszőlő; gyümölcs; szarvasmarha; sertés,—,—,—,FRQ

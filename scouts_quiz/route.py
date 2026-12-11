@@ -7,6 +7,7 @@ from . import app
 from .facts import get_fact, get_question, get_random_fact_id, seperate_choices, facts_cache
 from .stats import get_session, record_success, record_failure
 from .ui import success, failure
+from .map_handling import get_empty_map_and_items, question_type_to_answer_map
 
 
 one_year_seconds = 60*60*24*365
@@ -67,10 +68,12 @@ def show_question(exam: str):
         shuffle(choices)
         session['correct_answer'] = seperate_choices([question_details[2]])
         return render_template("question.html", question=question, choices=choices, question_type=question_type, exam=exam, score=session['score'], streak=session['streak'])
-    else:
+    elif question_type[0:3] == 'MAP':
+        blank_map, item_list, item_type = get_empty_map_and_items(question_type)
         session['correct_answer'] = question_details[2]
-        return render_template("question.html", question=question, question_type=question_type, exam=exam, score=session['score'], streak=session['streak'])
-        
+        return render_template("question.html", question=question, question_type=question_type, exam=exam, score=session['score'], streak=session['streak'], blank_map=blank_map, item_list=item_list, item_type=item_type)
+    elif question_type == "FRQ":
+        return render_template("question.html", question=question, choices=choices, question_type=question_type, exam=exam, score=session['score'], streak=session['streak'])
 
 @app.route("/question/<string:exam>/resultMC", methods=['POST'])
 def process_multi_choice(exam: str):
