@@ -1,24 +1,67 @@
-
 {% extends "base.html" %}
+
+{% block content_class %}home-content{% endblock %}
+
+{% block image %}
+<div class="home-hero">
+    <img src="{{ url_for('static', filename='home_screen_img_small.webp') }}" alt="Home Screen Img" class="home-photo">
+
+    <div class="home-photo-text">
+        <span>Cserkész Vizsga Gyakorlat</span>
+        <img src="{{ url_for('static', filename='kmcssz_icon.png') }}" alt="KMCSz Icon" class="simple-img">
+    </div>
+</div>
+{% endblock %}
 
 {% block content %}
 <p>Üdvözöljük a Cserkész Vizsga App-re.</p>
 <p>To get english translations, click on the translation icon in the search bar and select "English".</p>
 
 <div class="exam-options">
-    <a href="{{ url_for('show_question', exam='ŐV') }}"
-        class="exam-card">
+    <a href="{{ url_for('show_question', exam='ŐV') }}" class="exam-card">
         <h2>ŐV Vizsga</h2>
         <p>Gyakorolj az ŐV vizsgára!</p>
         <span>Gyakorlás →</span>
     </a>
 
-    <a href="{{ url_for('show_question', exam='ST') }}"
-        class="exam-card">
+    <a href="{{ url_for('show_question', exam='ST') }}" class="exam-card">
         <h2>ST Vizsga</h2>
-        <p>Gyakorolj az ST vizsgára!</p>
+        <p>Gyakorolj a ST vizsgára!</p>
         <span>Gyakorlás →</span>
     </a>
 </div>
+
+<br>
+
+<div class="switch-container">
+    <span>Játékos pontozás</span>
+    <label class="switch">
+        <input type="checkbox" id="gamified-scoring" {% if session.get("gamified_scoring", False) %}checked{% endif %}>
+        <span class="slider round"></span>
+    </label>
+</div>
+
+<script>
+    function updateSetting(setting, value) {
+        fetch("{{ url_for('update_setting') }}", {
+            method: "POST", headers: {"Content-Type": "application/x-www-form-urlencoded"},
+            body: `setting=${setting}&value=${value}`
+        })
+            .then(response => {
+                if (!response.ok) {
+                    throw new Error("Failed to update setting");
+                }
+                console.log("Setting updated successfully");
+            })
+            .catch(error => {console.error(error);
+            });
+    }
+
+    const slider = document.getElementById("gamified-scoring"); // duplicate these 3 lines for more switches
+    slider.addEventListener("change", function () {
+        updateSetting("gamified_scoring", slider.checked);
+
+    });
+</script>
 
 {% endblock %}

@@ -138,6 +138,25 @@ def favicon():
     return send_from_directory(app.static_folder, 'scouts-app-favicon.png')   
 
 
+@app.route("/update_setting", methods=["POST"])
+def update_setting():
+    session = get_session()
+
+    setting = request.form.get("setting")
+    value = request.form.get("value") == "true"
+
+    allowed_settings = [  # Add more switches and values
+        "gamified_scoring"
+    ]
+
+    if setting not in allowed_settings:
+        return "Invalid setting", 400
+
+    session[setting] = value
+
+    return "", 204
+
+
 @app.errorhandler(404)
 def not_found(e):
     return render_template('404.html'), 404

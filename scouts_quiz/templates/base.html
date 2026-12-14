@@ -13,11 +13,13 @@
             <form action="{{ url_for('delete_my_cookie') }}" method="POST">
                 <button type="submit" onclick="return confirm('Biztosan törlöd a profilodat?')">Profil törlése</button>
             </form>
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSfvOI-RJqqh45lSewE3xRsCHQB7-zpKhQfPv-dD3ro0pdiILA/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer">Ötletek</a>
         </div>
     </nav>
+    {% block image %} {% endblock %}
     <body>
     
-    <div class="content_padding">
+    <div class="content_padding {% block content_class %}{% endblock %}">
 
     <h1>Cserkész Vizsga App</h1>
     <br>
