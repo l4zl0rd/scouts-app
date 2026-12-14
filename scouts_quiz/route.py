@@ -5,7 +5,7 @@ from random import shuffle
 from flask import render_template, request, redirect, make_response, url_for, send_from_directory
 from . import app
 from .facts import get_fact, get_question, get_random_fact_id, seperate_choices, facts_cache
-from .stats import get_session, record_success, record_failure
+from .stats import get_session, record_success, record_failure, get_score_streak
 from .ui import success, failure
 from .map_handling import get_empty_map_and_items, question_type_to_answer_map
 
@@ -45,24 +45,26 @@ def show_question(exam: str):
     session['question_type'] = question_type
     session['fact_id'] = fact_id
 
+    score, streak = get_score_streak()
+
     if fact_id not in session["question_buckets"]:
         session["question_buckets"][fact_id] = 0
 
     if question_type == "MC":
         session['correct_answer'] = question_details[2]
         shuffle(choices)
-        return render_template("question.html", question=question, choices=choices, question_type=question_type, exam=exam, score=session['score'], streak=session['streak'])
+        return render_template("question.html", question=question, choices=choices, question_type=question_type, exam=exam, score=score, streak=streak)
     elif question_type == 'SA':
         choices = seperate_choices(choices)
         shuffle(choices)
         session['correct_answer'] = seperate_choices([question_details[2]])
-        return render_template("question.html", question=question, choices=choices, question_type=question_type, exam=exam, score=session['score'], streak=session['streak'])
+        return render_template("question.html", question=question, choices=choices, question_type=question_type, exam=exam, score=score, streak=streak)
     elif question_type[0:3] == 'MAP':
         blank_map, item_list, item_type = get_empty_map_and_items(question_type)
         session['correct_answer'] = question_details[2]
-        return render_template("question.html", question=question, question_type=question_type, exam=exam, score=session['score'], streak=session['streak'], blank_map=blank_map, item_list=item_list, item_type=item_type)
+        return render_template("question.html", question=question, question_type=question_type, exam=exam, score=score, streak=streak, blank_map=blank_map, item_list=item_list, item_type=item_type)
     elif question_type == "FRQ":
-        return render_template("question.html", question=question, choices=choices, question_type=question_type, exam=exam, score=session['score'], streak=session['streak'])
+        return render_template("question.html", question=question, choices=choices, question_type=question_type, exam=exam, score=score, streak=streak)
 
 @app.route("/question/<string:exam>/resultMC", methods=['POST'])
 def process_multi_choice(exam: str):
