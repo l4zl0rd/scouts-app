@@ -8,7 +8,7 @@ WORKDIR /app
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
-#expects a scout_study/ folder to exist in your repository. We haven't created the actual app structure yet, so that's okay for now — we'll make sure it exists before we attempt to build or deploy.
+#expects a scouts_quiz/ folder to exist in your repository. We haven't created the actual app structure yet, so that's okay for now — we'll make sure it exists before we attempt to build or deploy.
 COPY scouts_quiz/ scouts_quiz/
 
 # Cloud Run tells the container which port to listen on via $PORT.

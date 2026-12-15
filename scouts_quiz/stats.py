@@ -20,7 +20,7 @@ def get_session():
 def record_success(fact_id: str) -> None:
     if session.get("gamified_scoring", False):
         session["streak_game"] += 1
-        bonus = min(session["streak_game"] * 0.2, 3) -0.2
+        bonus = round(min(session["streak_game"] * 0.2, 3) -0.2, 2)
         session["score_game"] += 1 + bonus 
     else:
         session["streak"] += 1
@@ -31,7 +31,7 @@ def record_success(fact_id: str) -> None:
 
 def record_failure(fact_id: str) -> None:
     if session.get("gamified_scoring", False):
-        session['stream_game'] = 0
+        session['streak_game'] = 0
     else:
         session["streak"] = 0
     session["question_buckets"][fact_id] = 0
