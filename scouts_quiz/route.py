@@ -7,7 +7,7 @@ from . import app
 from .facts import get_fact, get_question, get_random_fact_id, seperate_choices, facts_cache
 from .stats import get_session, record_success, record_failure, get_score_streak
 from .ui import success, failure
-from .map_handling import get_empty_map_and_items, question_type_to_answer_map
+from .map_handling import get_empty_map_and_items, get_answer_maps
 
 
 one_year_seconds = 60*60*24*365
@@ -60,11 +60,11 @@ def show_question(exam: str):
         session['correct_answer'] = seperate_choices([question_details[2]])
         return render_template("question.html", question=question, choices=choices, question_type=question_type, exam=exam, score=score, streak=streak)
     elif question_type[0:3] == 'MAP':
-        blank_map, item_list, item_type = get_empty_map_and_items(question_type)
+        blank_map, item_list, item_type = get_empty_map_and_items(question_type, exam)
         session['correct_answer'] = question_details[2]
         return render_template("question.html", question=question, question_type=question_type, exam=exam, score=score, streak=streak, blank_map=blank_map, item_list=item_list, item_type=item_type)
     elif question_type == "FRQ":
-        return render_template("question.html", question=question, choices=choices, question_type=question_type, exam=exam, score=score, streak=streak)
+        return render_template("question.html", question=question, choices=choices, question_type=question_type, exam=exam, score=score, streak=streak, answer=question_details[2])
 
 @app.route("/question/<string:exam>/resultMC", methods=['POST'])
 def process_multi_choice(exam: str):
@@ -93,7 +93,7 @@ def process_map(exam: str, choice: str):
     else:
         record_failure(session['fact_id'])
         failure(f"Majdnem. Jelölted: {choice}. Válasz: {correct}.")
-        return render_template("correct_map.html", map_type=question_type_to_answer_map.get(session['question_type']), exam=exam)
+        return render_template("correct_map.html", answer_map=get_answer_maps(session['question_type'], exam), exam=exam)
 
 
 @app.route("/question/<string:exam>/resultSA", methods=['POST'])
@@ -161,4 +161,4 @@ def update_setting():
 
 @app.errorhandler(404)
 def not_found(e):
-    return render_template('404.html'), 404
+    return render_template('404.html', e=e), 404

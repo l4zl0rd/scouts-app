@@ -1,4 +1,4 @@
-name_and_coords_on_map = {  # Name of item, percent of the image from the left wall, percent away from the top wall.
+ov_name_and_coords_on_map = {  # Name of item, percent of the image from the left wall, percent away from the top wall.
     "blank_city_map.png" : [
         ['Sárospatak', 76.63, 17.78],
         ['Tokaj', 74.48, 24.38],
@@ -33,8 +33,8 @@ name_and_coords_on_map = {  # Name of item, percent of the image from the left w
     "blank_outer_city_map.png" : [ 
         ["Pozsony", 23.78, 28.75],
         ["Kassa", 53.51, 21.25],
-        ["Ungvár", 61.6, 21.25],
-        ["Munkács", 63.91, 29.25],
+        ["Ungvár", 61.79, 21.60],
+        ["Munkács", 64.97, 24.96],
         ["Nagyvárad", 54.08, 29],
         ["Marosvásárhely", 59.79, 44.26],
         ["Kolozsvár", 77.62, 56.76],
@@ -143,29 +143,219 @@ name_and_coords_on_map = {  # Name of item, percent of the image from the left w
 
 }
 
-question_type_to_answer_map = {
-    'MAP_CITIES' : 'city_map.png',
-    'MAP_OUTER_CITIES' : 'outer_city_map.png',
-    'MAP_WATER' : 'water_map.png',
-    'MAP_MOUNTAIN_RANGES' : 'range_map.png',
-    'MAP_COUNTRIES' : 'country_map.png',
-    'MAP_LANDSCAPES' : 'landscape_map.png',
-    'MAP_REGIONS' : 'region_map.png',
+st_name_and_coords_on_map = {
+    "blank_water_map.png": [
+        ['Morva', 23.53, 15.37],
+        ['Duna', 14.37, 27.52],
+        ['Vág', 28.13, 26.30],
+        ['Garam', 37.54, 28.67],
+        ['Ipoly', 42.76, 27.37],
+        ['Sajó', 48.81, 29.28],
+        ['Hernád', 54.29, 30.20],
+        ['Bodrog', 59.46, 23.70],
+        ['Tisza', 60.19, 30.28],
+        ['Tisza', 72.13, 29.82],
+        ['Fek. Tisza', 75.28, 28.06],
+        ['Feh. Tisza', 77.92, 30.35],
+        ['Szamos', 67.79, 37.46],
+        ['Nagy Szamos', 77.66, 42.35],
+        ['Kis Szamos', 71.72, 48.39],
+        ['Lajta', 17.06, 33.49],
+        ['Fertő-tó', 19.70, 32.11],
+        ['Kis-Duna', 24.56, 30.96],
+        ['Mosoni-Duna', 23.53, 34.33],
+        ['Rába', 25.08, 38.99],
+        ['Répce', 21.41, 40.44],
+        ['Rába', 18.92, 47.25],
+        ['Marcal', 23.63, 46.64],
+        ['Zala', 20.17, 49.01],
+        ['Mura', 22.91, 56.57],
+        ['Dráva', 16.29, 58.56],
+        ['Dráva', 29.63, 65.83],
+        ['Balaton', 30.20, 50.30],
+        ['Kis Balaton', 24.51, 53.98],
+        ['Sió', 33.87, 50.76],
+        ['Koppány', 30.35, 56.50],
+        ['Kapos', 31.23, 58.87],
+        ['Velencei-tó', 33.66, 46.41],
+        ['Duna', 34.07, 35.55],
+        ['Duna', 38.31, 52.52],
+        ['Tisza-tó', 49.79, 40.14],
+        ['Tisza', 49.48, 45.57],
+        ['Körös', 49.12, 53.21],
+        ['Berettyó', 53.77, 43.73],
+        ['Sebes Körös', 54.45, 49.54],
+        ['Fekete Körös', 59.46, 54.28],
+        ['Fehér Körös', 55.95, 57.11],
+        ['Maros', 54.71, 61.54],
+        ['Maros', 71.25, 65.14],
+        ['Temes', 56.93, 68.35],
+        ['Tisza', 46.54, 69.11],
+        ['Száva', 26.58, 77.98],
+        ['Duna', 43.23, 79.20],
+        ['Száva', 43.33, 87.39],
+        ['Duna', 56.00, 87.92],
+        ['Olt', 85.01, 64.30],
+        ['Olt', 78.08, 83.79],
+        ['Medve tó', 82.52, 54.28],
+        ['Gyilkos tó', 89.71, 53.67],
+        ['Szent Anna tó', 92.37, 61.31],
+    ],
+    "blank_landscape_map.png": [
+        ["Délvidék", 37.04, 74.15],
+        ["Erdély", 73.09, 47.92],
+        ["Felvidék", 40.08, 18.95],
+        ["Kárpátalja", 72.74, 21.32],
+        ["Kisalföld", 26.56, 40.12],
+        ["Nagy-Alföld", 55.64, 42.67],
+        ["Alpokalja", 14.80, 38.90],
+        ["Dunántúl", 33.64, 51.37]
+    ],
+    "blank_range_map.png": [
+        ["Északnyugati-Kárpátok", 37.83, 19.39],
+        ["Déli-Kárpátok", 73.17, 75.43],
+        ["Keleti-Kárpátok", 85.15, 56.61],
+        ["Északkeleti-Kárpátok", 65.93, 24.63],
+        ["Dunántúli-középhegység", 31.42, 44.49],
+        ["Mátra", 43.34, 33.88],
+        ["Zempléni-hegység", 54.77, 24.41],
+        ["Eperjes–Tokaji-hegység", 54.53, 17.11],
+        ["Háromszéki-havasok", 89.26, 67.63],
+        ["Máramarosi-havasok", 76.58, 36.40],
+        ["Erdélyi-szigethegység", 64.33, 56.49],
+        ["Tátra", 43.99, 12.84],
+        ["Vereckei-hágó", 66.56, 19.31],
+        ["Dévényi-szoros", 22.86, 29.58],
+        ["Békás-szoros", 85.28, 52.30],
+        ["Gyimesi-szoros", 87.36, 56.53],
+        ["Tordai-hasadék", 70.19, 56.31],
+        ["Gerlachfalvi-csúcs", 45.12, 13.45],
+        ["Székelykő", 69.54, 58.23],
+        ["Hargita", 83.39, 57.14],
+        ["Zborói-szoros", 53.41, 10.13],
+        ["Borsai-hágó", 78.48, 39.17],
+        ["Törcsvári-szoros", 81.39, 74.83],
+        ["Vöröstorony-szoros", 74.36, 73.10],
+        ["Kékestető", 44.27, 34.69]
+    ],
+    "blank_region_map.png": [
+        ["Palócföld", 41.50, 28.50],
+        ["Torockó", 70.20, 55.80],
+        ["Matyóföld", 48.10, 35.00],
+        ["Jászság", 42.60, 38.50],
+        ["Őrség", 15.40, 45.70],
+        ["Hajdúság", 54.90, 37.80],
+        ["Csallóköz", 28.30, 32.60],
+        ["Göcsej", 17.90, 52.80],
+        ["Kunság", 44.80, 48.40],
+        ["Székelyföld", 83.20, 60.40],
+        ["Rábaköz", 24.60, 39.30],
+        ["Kalotaszeg", 66.60, 51.30],
+        ["Ormánság", 28.60, 66.70],
+        ["Gyimesi Csángók", 93.00, 52.40],
+        ["Hétfalusi Csángók", 87.20, 67.60]
+    ],
+    "blank_city_map.png": [
+        ["Pozsony", 23.60, 29.36], #24.18, 29.41
+        ["Kassa", 53.32, 22.44], #56.76, 21.43
+        ["Nagyvárad", 59.44, 44.99], 
+        ["Temesvár", 52.47, 70.54],
+        ["Kolozsvár", 67.95, 52.00], #75.12, 49.00
+        ["Marosvásárhely", 77.13, 57.11],
+        ["Szabadka", 42.22, 65.33],
+
+        # Estimated city positions
+        ["Arad", 53.87, 62.36],
+        ["Nagybánya", 69.20, 39.35],
+        ["Csíkszereda", 84.93, 59.55], #93.52, 52.01
+        ["Székelyudvarhely", 81.37, 60.49],
+        ["Gyimes", 87.09, 55.85],
+        ["Sepsiszentgyörgy", 84.72, 67.96], #92.23, 61.77
+        ["Újvidék", 43.13, 77.45],
+        ["Komárom", 31.04, 36.71],
+        ["Dunaszerdahely", 27.37, 32.38],
+        ["Párkány", 35.66, 36.30],
+        ["Somorja", 25.02, 31.57],
+        ["Fülek", 43.29, 29.12],
+        ["Nagymegyer", 28.36, 34.89],
+        ["Zenta", 45.21, 66.91],
+        ["Temerin", 43.60, 75.45],
+        ["Kismarton", 19.37, 34.74],
+        ["Felsőőr", 16.95, 43.77],
+        ["Németújvár", 17.79, 47.59],
+        ["Felsőpulya", 19.18, 40.35]
+    ]
+
 }
 
-question_type_to_item_type = {
-    'MAP_CITIES' : 'Város',
-    'MAP_OUTER_CITIES' : 'Város',
-    'MAP_WATER' : 'Folyó vagy tó - egy vagy több kijelölt pont',
-    'MAP_MOUNTAIN_RANGES' : 'Hegység',
-    'MAP_COUNTRIES' : 'Ország',
-    'MAP_LANDSCAPES' : 'Tájegység',
-    'MAP_REGIONS' : 'Történelmi és földrajzi tájegységek',
+MAP_TYPES = {
+    "MAP_CITIES": {
+        "blank_map": "blank_city_map.png",
+        "answer_map": "city_map.png",
+        "item_type": "Város",
+    },
+    "MAP_OUTER_CITIES": {
+        "blank_map": "blank_outer_city_map.png",
+        "answer_map": "outer_city_map.png",
+        "item_type": "Város",
+    },
+    "MAP_WATER": {
+        "blank_map": "blank_water_map.png",
+        "answer_map": "water_map.png",
+        "item_type": "Folyó vagy tó",
+    },
+    "MAP_MOUNTAIN_RANGES": {
+        "blank_map": "blank_range_map.png",
+        "answer_map": "range_map.png",
+        "item_type": "Hegység",
+    },
+    "MAP_COUNTRIES": {
+        "blank_map": "blank_country_map.png",
+        "answer_map": "country_map.png",
+        "item_type": "Ország",
+    },
+    "MAP_LANDSCAPES": {
+        "blank_map": "blank_landscape_map.png",
+        "answer_map": "landscape_map.png",
+        "item_type": "Tájegység",
+    },
+    "MAP_REGIONS": {
+        "blank_map": "blank_region_map.png",
+        "answer_map": "region_map.png",
+        "item_type": "Történelmi és földrajzi tájegységek",
+    },
+}
+
+MAP_COORDINATES = {
+    "ŐV": ov_name_and_coords_on_map,
+    "ST": st_name_and_coords_on_map,
 }
 
 
-def get_empty_map_and_items(question_type: str):
-    empty_map_name = "blank_" + question_type_to_answer_map.get(question_type)
-    item_list=name_and_coords_on_map.get(empty_map_name)
-    item_type = question_type_to_item_type[question_type]
-    return empty_map_name, item_list, item_type
+def get_answer_maps(question_type: str, exam):
+    if exam == 'ST':
+        map_prefix='st_maps/'
+    elif exam == 'ŐV':
+        map_prefix='ov_maps/'
+    answer_map = MAP_TYPES[question_type]['answer_map']
+    return map_prefix+answer_map
+
+
+def get_empty_map_and_items(question_type: str, exam: str):
+    try:
+        map_info = MAP_TYPES[question_type]
+        exam_maps = MAP_COORDINATES[exam]
+        item_list = exam_maps[map_info["blank_map"]]
+
+    except KeyError as e:
+        raise ValueError(
+            f"Map configuration missing for exam={exam}, "
+            f"question_type={question_type}: {e}"
+        ) from e
+    
+    if exam == 'ST':
+        map_prefix='st_maps/'
+    elif exam == 'ŐV':
+        map_prefix='ov_maps/'
+
+    return (map_prefix+map_info["blank_map"], item_list, map_info["item_type"])

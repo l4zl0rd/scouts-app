@@ -23,7 +23,21 @@
 
 {% elif question_type == "FRQ" %} <!-- Writing questions - save for last -->
 <p>Kérdés még nem müködik</p>
-<input type="text" id="name" name="name" required minlength="4" maxlength="8" size=100% />
+<input type="text" id="name" name="name" required minlength="4" maxlength="100" style="width:100%; box-sizing:border-box;" />
+<br><br>
+
+<button onclick="toggleText()">Válasz</button>
+<div id="hidden" style="display:none;">
+  {{ answer }}
+</div>
+
+<script>
+function toggleText() {
+  const el = document.getElementById("hidden");
+  el.style.display = el.style.display === "none" ? "block" : "none";
+}
+</script>
+
 <br><br>
 <a href="{{ url_for('show_question', exam=exam)}}">Tovább</a>
 
@@ -41,7 +55,7 @@
     <p>({{ item_type }})</p> <br>
 
     <div class="map-container">
-        <img src="{{ url_for('static', filename='maps/'+blank_map) }}" alt="Blank Map">
+        <img src="{{ url_for('static', filename=blank_map) }}" alt="Blank Map">
         
         {% for item in item_list %}
             <a class="dot" href="{{ url_for('process_map', exam=exam, choice=item[0]) }}" style="left: {{ item[1] }}%; top: {{ item[2] }}%;"></a>
